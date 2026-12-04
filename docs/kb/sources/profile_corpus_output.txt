@@ -1,0 +1,451 @@
+
+======== 1. Tablas y filas por edicion ========
+small 2 tablas: {'cord': 37526, 'quipu': 600}
+medium 2 tablas: {'cord': 52706, 'quipu': 600}
+large 39 tablas: {'accepted_color': 53697, 'accepted_knot': 107862, 'as1_as9_ascher_cord_color': 697, 'as1_as9_cord': 681, 'as1_as9_cord_cluster': 238, 'as1_as9_khipu_main': 9, 'as1_as9_knot': 1872, 'as1_as9_knot_cluster': 955, 'as1_as9_primary_cord': 9, 'cord': 52706, 'okr_archive_dc': 6, 'okr_ascher_canutito_color': 465, 'okr_ascher_canuto_color': 994, 'okr_ascher_color_dc': 64, 'okr_ascher_cord_color': 56306, 'okr_attachment_dc': 3, 'okr_beginning_dc': 9, 'okr_canutito': 493, 'okr_canuto': 236, 'okr_canuto_cluster': 70, 'okr_color_operator_dc': 6, 'okr_cord': 54403, 'okr_cord_classification_dc': 0, 'okr_cord_cluster': 14847, 'okr_fiber_dc': 11, 'okr_grouping_class_dc': 12, 'okr_khipu_main': 619, 'okr_knot': 110677, 'okr_knot_cluster': 60169, 'okr_knot_type_dc': 8, 'okr_pigmentation_dc': 1, 'okr_primary_cord': 633, 'okr_regions_dc': 53, 'okr_registry': 702, 'okr_structure_dc': 3, 'okr_termination_dc': 7, 'quipu': 600, 'source_manifest': 3, 'source_record': 591}
+medium.cord == large.cord: True
+medium.quipu == large.quipu: True
+small cord ids == medium level-1 ids: True
+  small vs medium quipu_id: iguales=37526 de 37526
+  small vs medium recorded_order: iguales=37526 de 37526
+  small vs medium total_value: iguales=37526 de 37526
+  small vs medium color_pattern: iguales=37526 de 37526
+  small vs medium okr_group_id: iguales=37526 de 37526
+  small vs medium group_spacing_cm: iguales=37526 de 37526
+  small.okr_id == okr_ids[record_index-1]: 37526 de 37526
+  small: QU distintos 582 KH distintos 587
+
+======== 1b. QU / KH / record_index ========
+QU por numero de KH: {1: 595, 2: 5}
+QU multi-KH:
+     quipu_id          alias              okr_ids
+72    QU0073          AS063  ["KH0074","KH0075"]
+74    QU0075          AS065  ["KH0077","KH0078"]
+173   QU0174  UR1162A;AS162  ["KH0178","KH0179"]
+193   QU0194          AS182  ["KH0199","KH0200"]
+228   QU0229          AS215  ["KH0235","KH0236"]
+KH referenciados 605 distintos 597 KH en >1 QU: {'KH0607': 4, 'KH0605': 3, 'KH0606': 3, 'KH0604': 2}
+QU sin cuerdas: 17 ['QU0022', 'QU0585', 'QU0586', 'QU0587', 'QU0588', 'QU0589', 'QU0590', 'QU0591', 'QU0592', 'QU0593', 'QU0594', 'QU0595', 'QU0596', 'QU0597', 'QU0598', 'QU0599', 'QU0600']
+fichas con cuerdas (QU,record_index): 588
+prefijos alias: {'UR': 362, 'AS': 155, 'PE': 56, 'QU': 27}
+alias con varios nombres (';'): 101
+registry: 702 KH fuera del inventario: 105
+source_record por fuente: {'okr': 582, 'as1_as9': 9}
+cord_id namespaces: {'okr': 52025, 'as1_as9': 681}
+
+======== 2. Niveles, clasificacion, padres ========
+               n  parent_null
+okr_level                    
+-3            24            0
+-2            82            1
+-1           155          155
+ 1         37526        37526
+ 2         13168           12
+ 3          1498            0
+ 4           228            3
+ 5            22            0
+ 6             3            0
+okr_level           -3  -2   -1      1      2     3    4   5   6
+okr_classification                                              
+(null)              24  82    0  36478  13165  1498  228  22   3
+A                    0   0    0     91      0     0    0   0   0
+B                    0   0    0     70      0     0    0   0   0
+C                    0   0    0     96      0     0    0   0   0
+F                    0   0    0     15      0     0    0   0   0
+K                    0   0    0    101      0     0    0   0   0
+M                    0   0    0    502      0     0    0   0   0
+PA                   0   0    0     32      0     0    0   0   0
+S                    0   0    0     13      2     0    0   0   0
+T                    0   0  155    116      0     0    0   0   0
+TPA                  0   0    0      3      0     0    0   0   0
+U                    0   0    0      7      1     0    0   0   0
+X                    0   0    0      2      0     0    0   0   0
+parent_cord_id que no existe como cord_id: 0
+subsidiarias (|nivel|>=2) sin padre: 16 en fichas: {('QU0071', 1): 5, ('QU0080', 1): 3, ('QU0232', 1): 8}
+nivel hijo vs padre: {-2: {-3: 24, -2: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0}, -1: {-3: 0, -2: 53, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0}, 1: {-3: 0, -2: 28, 2: 13156, 3: 0, 4: 0, 5: 0, 6: 0}, 2: {-3: 0, -2: 0, 2: 0, 3: 1498, 4: 0, 5: 0, 6: 0}, 3: {-3: 0, -2: 0, 2: 0, 3: 0, 4: 225, 5: 0, 6: 0}, 4: {-3: 0, -2: 0, 2: 0, 3: 0, 4: 0, 5: 22, 6: 0}, 5: {-3: 0, -2: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 3}}
+subsidiarias con recorded_order repetido bajo mismo padre: 0
+min recorded_order entre hermanas (dist): {1: 8705, 2: 2}
+
+======== 2b. Valores ========
+                          n   null  zero
+value_status                            
+available             35761      0     0
+invalid_contribution    133    133     0
+no_knots              16811  16811     0
+omitted_knots             1      1     0
+level1 value_status: {'available': 24802, 'no_knots': 12628, 'invalid_contribution': 95, 'omitted_knots': 1}
+total_value level1 describe: {'count': 24802.0, 'mean': 315.7, 'std': 3346.0, 'min': 1.0, '25%': 4.0, '50%': 14.0, '75%': 66.0, 'max': 320535.0}
+total_value level1 quantiles: {0.5: 14.0, 0.9: 331.0, 0.99: 5229.309999999859} max 320535.0
+
+======== 2c. Color ========
+                  n  null
+color_status             
+absent         1272  1272
+complete      51357     0
+partial          77    33
+  contiene ' | ': 1790
+  contiene ':': 10097
+  contiene '-': 2303
+  contiene '*': 442
+  contiene '%': 267
+  contiene '/': 0
+  empieza por ':' (componente vacio): 14
+  'DB ' con espacio: 618
+  color_pattern distintos: 1335  top level-1: {'W': 9594, 'AB': 4767, 'MB': 3570, 'B': 1625, 'YB': 1335, 'LB': 876, 'AB:W': 820, 'KB': 751, 'MB:W': 606, 'NB': 590}
+
+======== 2d. Grupos y spacing (nivel 1) ========
+okr_group_id null: 0  ==0: 103
+group_spacing null: 103  ==0: 7182  >0: 30241
+grupos con >1 spacing distinto: 0 de 6557
+grupos no contiguos en recorded_order: 2
+grupos por ficha: {'count': 587.0, 'mean': 11.2, 'std': 21.8, 'min': 1.0, '25%': 3.0, '50%': 6.0, '75%': 12.0, 'max': 432.0}
+fichas con 1 solo grupo: 65
+
+======== 3. Orden registrado (nivel 1) ========
+fichas: 588  con duplicados de recorded_order: 6  con huecos: 24  order_min!=1: 3
+    quipu_id  record_index  okr_id  n_level1  order_min  order_max  order_dups  order_gaps
+1     QU0002             1  KH0003         7        1.0        6.0           1           0
+7     QU0008             1  KH0009       225        1.0      226.0           0           1
+9     QU0010             1  KH0011        25        2.0       27.0           0           1
+12    QU0013             1  KH0014        89        1.0       90.0           0           1
+52    QU0054             1  KH0055        87        1.0       98.0           0          11
+59    QU0061             1  KH0062        30        1.0       34.0           0           4
+65    QU0067             1  KH0068       557        1.0      559.0           0           2
+69    QU0071             1  KH0072         8        1.0        9.0           0           1
+76    QU0076             1  KH0079       147        1.0      170.0           0          23
+77    QU0077             1  KH0080       140        1.0      143.0           0           3
+82    QU0082             1  KH0085         0        NaN        NaN           0           0
+106   QU0106             1  KH0109        66        1.0       76.0           0          10
+126   QU0126             1  KH0129        48        1.0       55.0           0           7
+213   QU0211             1  KH0217        73        1.0       84.0           0          11
+221   QU0219             1  KH0225       201        1.0      211.0           0          10
+228   QU0226             1  KH0232        65        1.0       68.0           0           3
+231   QU0229             1  KH0235        27        1.0       28.0           0           1
+233   QU0230             1  KH0237       406        1.0      407.0           0           1
+236   QU0233             1  KH0240       472        1.0      482.0           0          10
+238   QU0235             1  KH0242       570        1.0      571.0           0           1
+249   QU0246             1  KH0253        95        1.0       97.0           0           2
+270   QU0267             1  KH0275       123        1.0      125.0           0           2
+272   QU0269             1  KH0277        43        1.0       47.0           0           4
+273   QU0270             1  KH0278        45        1.0       46.0           0           1
+345   QU0342             1  KH0358       145        2.0      167.0           0          21
+368   QU0365             1  KH0381        24        1.0       26.0           0           2
+376   QU0373             1  KH0389       148        1.0      146.0           2           0
+477   QU0474             1  KH0489        59        1.0       57.0           2           0
+518   QU0515             1  KH0530        53        1.0       52.0           1           0
+562   QU0559             1  KH0574        51        1.0       48.0           3           0
+
+======== 3b. Large: okr_cord vs cord, medidas fisicas ========
+okr_cord filas 54403  con quipu_id null: 2378  presentes en cord: 52025
+CORD_ORDINAL==recorded_order: 52025 de 52025
+nivel1: ATTACH_POS==0: 36995 >0: 3  CORD_LENGTH==0: 1778  de 36998
+ATTACHMENT_TYPE nivel1: {'R': 13073, 'V': 12314, 'U': 10845, '': 761, '(null)': 5}
+ATTACH_POS>0 por nivel: {-3: 0, -2: 0, -1: 0, 1: 3, 2: 11015, 3: 1257, 4: 186, 5: 19, 6: 3}  filas por nivel: {-3: 24, -2: 54, -1: 154, 1: 36998, 2: 13045, 3: 1497, 4: 228, 5: 22, 6: 3}
+as1_as9_cord ATTACH_POS>0 / CORD_LENGTH>0 por nivel:
+    CORD_LEVEL    n   ap   cl
+0          -2   28   28   28
+1          -1    1    0    1
+2           1  528    0  528
+3           2  123  122  123
+4           3    1    1    1
+okr_knot_cluster START_POS>0: 60080 de 60169 {'count': 60169.0, 'mean': 14.9, 'std': 9.9, 'min': 0.0, '25%': 8.5, '50%': 13.5, '75%': 19.0, 'max': 805.0}
+CORD_LENGTH nivel1 >0 describe: {'count': 35220.0, 'mean': 33.9, 'std': 13.8, 'min': 0.5, '25%': 26.0, '50%': 34.5, '75%': 41.5, 'max': 415.0}
+fichas con >=3 ATTACH_POS>0: 0  de ellas ATTACH_POS monotono con recorded_order: 0
+
+======== 3c. Nudos (large) ========
+accepted_knot: 107862  sin match en knot: 0
+available: total_value == sum(knot_value_type de accepted_knot): 35761 de 35761
+no_knots con nudos en fuente: 0
+invalid_contribution: nudos con knot_value_type==0: 205 de 438
+TYPE_CODE: {'S': 76410, 'L': 26781, 'E': 8471, "''": 253, 'SP': 247, '': 152, 'TF': 128, 'EE': 75, 'LL': 17, 'BL': 14, '18': 1}
+S por valor: {10: 56427, 100: 16354, 1000: 3094, 10000: 253, 1: 245, 0: 20}
+L: knot_value_type==NUM_TURNS: 21942 de 22108
+E valor: {1: 8372, 10: 43, 100: 29, 0: 22}
+
+======== 4. Perfil por ficha (pendientes = nivel 1 sin T/TPA/M/K/X) ========
+n_pendants: {'count': 588.0, 'mean': 62.6, 'std': 97.8, 'min': 0.0, '25%': 15.0, '50%': 32.0, '75%': 74.0, 'max': 1404.0}
+histograma n_pendants: {Interval(-1, 0, closed='right'): 2, Interval(0, 9, closed='right'): 91, Interval(9, 19, closed='right'): 94, Interval(19, 35, closed='right'): 131, Interval(35, 50, closed='right'): 57, Interval(50, 100, closed='right'): 114, Interval(100, 200, closed='right'): 63, Interval(200, 10000, closed='right'): 36}
+fichas 20-35 pendientes: 131  22-30: 81  exactamente 26: 8
+con subsidiarias: 395  con superiores: 43  con marcadores: 63
+  pct_values_available>=50: 501
+  pct_values_available>=80: 324
+  pct_values_available>=90: 211
+  pct_values_available>=100: 113
+  20-35 pend y >=80% valores: 88  +subsidiarias: 55
+total_sum: {'count': 563.0, 'mean': 13773.0, 'std': 65150.0, 'min': 1.0, '25%': 167.0, '50%': 717.0, '75%': 4307.0, 'max': 1017943.0}
+fichas total_sum entre 2000 y 8000: 87  max_value>=400: 183
+n_distinct_colors: {'count': 588.0, 'mean': 7.1, 'std': 7.9, 'min': 0.0, '25%': 3.0, '50%': 5.0, '75%': 9.0, 'max': 111.0}
+n_groups: {'count': 588.0, 'mean': 10.0, 'std': 14.5, 'min': 0.0, '25%': 2.0, '50%': 6.0, '75%': 11.0, 'max': 212.0}
+procedencia (fichas): {'(null)': 211, 'Pachacamac': 90, 'Ica': 49, 'Incahuasi': 29, 'Leymebamba': 22, 'Huaquerones': 19, 'Nazca': 13, 'Armatambo, Huaca San Pedro': 11, 'Between Ica and Pisco': 8, 'Valle de Ica Hacienda Callango Ocucaje': 8, 'Paracas': 7, 'Hacienda Ullujalla y Callengo': 7, 'Santa': 6, 'Huacho': 6, 'Marquez': 6}
+macro-region (okr_regions_dc) por ficha: {'(sin dato)': 265, 'SouthCentral': 180, 'South': 53, 'Central': 39, 'North': 34, 'Unknown': 9, 'NorthCentral': 8}
+khipu_main REGION: {'': 387, '(null)': 97, '"Central Coast, Peru"': 27, 'Puruchuco': 24, 'Chachapoyas': 22, '"South Coast, Peru"': 19, '"Inka, Late Horizon"': 18, 'unknown': 14, 'Nazca': 6, '"North-Central Coast, Peru"': 2, '"Inka, Playa Miller"': 1, ' ': 1, 'near Lima': 1}
+khipu_main EARLIEST/LATEST: {('0000-00-00', '0000-00-00'): 502, ('1600-01-01', '1600-01-01'): 19, ('1600-01-01', '1630-01-01'): 1, (nan, nan): 97}
+DUPLICATE_FLAG: {0.0: 522, nan: 97}  COMPLETE: {0.0: 522, nan: 97}
+  provenance ~ Hu.nuco: fichas 0  museo~: 0
+  provenance ~ Cuzco|Cusco: fichas 1  museo~: 11
+  provenance ~ Incahuasi|Inkawasi: fichas 29  museo~: 29
+  provenance ~ Puruchuco: fichas 4  museo~: 24
+
+Candidatas estructurales (20-35 pendientes, >=80% valores):
+    quipu_id  record_index  okr_id                       alias  n_pendants  n_subsidiaries  n_top  pct_values_available  total_sum  max_value  n_groups  n_distinct_colors                                  provenance
+381   QU0378             1  KH0394                       UR154          20               0      0                  90.0     3696.0      346.0         2                  2      Valle de Ica Hacienda Callango Ocucaje
+16    QU0017             1  KH0018                       AS017          20              19      0                  85.0       42.0        7.0         2                  1                                        None
+230   QU0228             1  KH0234                       AS214          20               0      0                 100.0      188.0       30.0         6                  4                                        None
+568   QU0565             1  KH0580                       PE050          20               9      0                  90.0      479.0      140.0        20                  3                    foothills of Cerro Solar
+121   QU0121             1  KH0124                       AS110          20               0      0                  95.0      424.0      167.0         2                  1                                  Pachacamac
+364   QU0361             1  KH0377                       UR137          20              12      0                  95.0      317.0       83.0         2                  2                      Chancay, Central Coast
+153   QU0153             1  KH0157                UR1141;AS141          20               0      0                 100.0      440.0       24.0        10                  1                                         Ica
+160   QU0160             1  KH0164                UR1148;AS148          20               0      0                 100.0    12336.0     2060.0        10                  5                                     Ocucaje
+410   QU0407             1  KH0422                       UR184          21              18      0                  90.5      319.0       79.0         8                  9                                        None
+431   QU0428             1  KH0443                       UR205          21              29      0                  90.5      166.0       21.0         9                 11                                        None
+115   QU0115             1  KH0118          UR1104;AS104;UR224          21               0      0                 100.0   205515.0    37076.0         4                  1                                  Pachacamac
+62    QU0064             1  KH0065                       AS054          21               5      0                  90.5     2456.0      451.0         4                  8               Hacienda Ullujalla y Callengo
+369   QU0366             1  KH0382                       UR142          21             104      0                  85.7     6051.0     2941.0         1                 13      Valle de Ica Hacienda Callango Ocucaje
+165   QU0165             1  KH0169                       AS153          21              19      0                  95.2      187.0       46.0         3                  4                                        None
+37    QU0039             1  KH0040              UR1033F;AS033F          21               0      0                  90.5      188.0       47.0         3                  3                                        None
+472   QU0469             1  KH0484                       UR248          21               3      0                  90.5    43096.0    20090.0         6                 13                                  Pachacamac
+283   QU0280             1  KH0293                       UR057          21              21      0                 100.0      102.0       20.0         4                  1                                      Atarco
+177   QU0176             1  KH0181                       AS164          22              11      0                 100.0      325.0       55.0         4                  2                                         Ica
+289   QU0286             1  KH0299                       UR062          22               1      0                  95.5     3242.0      620.0         6                  6                                 Huaquerones
+370   QU0367             1  KH0383                       UR143          22             111      0                  81.8     5216.0     2889.0         2                 14      Valle de Ica Hacienda Callango Ocucaje
+252   QU0249             1  KH0256                       UR020          22               6      0                 100.0    25545.0     5004.0         7                 12                                  Leymebamba
+29    QU0031             1  KH0032                 AS030;UR043          22               6      0                  95.5      728.0      221.0         5                  3      La puntilla, between Paracas and Pisco
+558   QU0555             1  KH0570                       PE040          22               2      0                  86.4       56.0       12.0        10                  3                                        None
+147   QU0147             1  KH0151                UR1135;AS135          22               1      0                  90.9     1961.0      503.0         3                  9                                         Ica
+510   QU0507             1  KH0522                       UR284          22               0      0                  95.5      379.0       96.0         6                  5                  Armatambo, Huaca San Pedro
+136   QU0136             1  KH0139  UR1124DETAIL1;AS124DETAIL1          23               5      0                 100.0    19585.0     4800.0         4                  3                                     Marquez
+203   QU0201             1  KH0207                       AS189          23              12      0                  87.0      227.0       40.0         5                  2                                  Pachacamac
+199   QU0197             1  KH0203                       AS185          23               7      0                 100.0      564.0      170.0         5                 14                                        None
+184   QU0183             1  KH0188                       AS171          23               1      0                 100.0      400.0       42.0        12                  8                                         Ica
+9     QU0010             1  KH0011                       AS010          23               0      2                  82.6      162.0       38.0         9                  4                                        None
+172   QU0172             1  KH0176                       AS160          23               0      0                  82.6      211.0       30.0         4                  6                       Between Ica and Pisco
+450   QU0447             1  KH0462                       UR225          23               0      0                  87.0      430.0       54.0         2                 11                                        None
+368   QU0365             1  KH0381                       UR141          24               6      3                  83.3     1216.0      260.0         3                  3                                        None
+303   QU0300             1  KH0313                       UR076          24               0      0                 100.0       83.0        9.0         5                  3                                 Huaquerones
+484   QU0481             1  KH0496                       UR260          24              23      0                 100.0      694.0      116.0         2                  3                                   Incahuasi
+72    QU0073             2  KH0075                       AS063          24               7      0                 100.0      453.0       72.0         3                  1                                        None
+392   QU0389             1  KH0405                       UR166          24               0      6                  91.7     3696.0      641.0         6                  9  Huando, Chancay, Peru (Gaffron Collection)
+553   QU0550             1  KH0565                       PE033          24               4      0                  95.8      118.0       16.0         3                  2                      Ullujaya, Ocucaje, Ica
+344   QU0341             1  KH0357                      UR117D          24               0      0                  91.7      168.0       40.0         6                  3                                     Paracas
+332   QU0329             1  KH0343                       UR107          25               3      0                 100.0      288.0       84.0        12                  5                                        None
+320   QU0317             1  KH0330                       UR094          25              44      0                  80.0     9063.0     2377.0         7                 12                                        None
+269   QU0266             1  KH0274                       UR042          25               0      0                  84.0      980.0      367.0         6                  7                                        None
+35    QU0037             1  KH0038              UR1033D;AS033D          25               0      0                  92.0      212.0       60.0        12                  3                                        None
+461   QU0458             1  KH0473                       UR237          26               0      0                  88.5     2263.0      800.0         9                  8                                        None
+540   QU0537             1  KH0552                       PE020          26               3      0                  84.6       87.0       12.0         5                  5                                  Pachacamac
+176   QU0175             1  KH0180                UR1163;AS163          26               1      0                  84.6      269.0      105.0         4                  2                                  Pachacamac
+555   QU0552             1  KH0567                       PE037          26               6      0                 100.0     9319.0     1434.0         7                 13                       Costa Central, Huacho
+321   QU0318             1  KH0331                       UR095          26               0      0                  92.3     1671.0     1256.0         6                 11                                        None
+118   QU0118             1  KH0121                UR1107;AS107          26               0      0                  84.6     2287.0      800.0         5                  4                                     Marquez
+250   QU0247             1  KH0254                       UR018          27               7      0                 100.0    26473.0     9018.0         4                  6                                  Leymebamba
+530   QU0527             1  KH0542                       PE010          27               0      0                  92.6    63409.0    11540.0         3                  4                                  Pachacamac
+51    QU0053             1  KH0054                       AS043          27               2      0                  88.9      221.0       94.0         3                 10                                        None
+231   QU0229             1  KH0235                       AS215          27               6      1                 100.0      146.0       37.0        10                  4                                       Nazca
+162   QU0162             1  KH0166                UR1150;AS150          27              14      0                  96.3     2118.0      475.0         4                  4                                         Ica
+88    QU0088             1  KH0091                       AS078          27               0      0                  81.5      101.0       10.0         7                  4                      Hacienda Copara, Nazca
+193   QU0192             1  KH0197                UR1180;AS180          27               8      0                  92.6    23461.0     4100.0         3                  3                                         Ica
+48    QU0050             1  KH0051                UR1040;AS040          27              18      0                  88.9     1285.0      108.0         3                  2                                        None
+467   QU0464             1  KH0479                       UR243          28               1      0                  92.9      439.0      201.0        10                  2                                  Pachacamac
+398   QU0395             1  KH0411                       UR172          28               0      0                  82.1      312.0       90.0         7                  4                                        None
+538   QU0535             1  KH0550                       PE018          28               7      0                  85.7      434.0       88.0         9                  1                                  Pachacamac
+280   QU0277             1  KH0290                      UR056A          28              14      0                  85.7      226.0       54.0         5                 10                                        None
+191   QU0190             1  KH0195                       AS178          29               1      0                  93.1      759.0      335.0         8                  4                                   near Lima
+430   QU0427             1  KH0442                       UR204          29              49      0                  89.7      544.0       50.0        15                 14                                        None
+182   QU0181             1  KH0186                       AS169          30               0      0                  93.3       86.0        6.0         9                  3                                        None
+408   QU0405             1  KH0420                       UR182          30               0      0                  80.0     3024.0      802.0         7                  9                                 Chuquitanta
+470   QU0467             1  KH0482                       UR246          30               0      4                 100.0     1104.0      151.0         4                  5                                  Pachacamac
+306   QU0303             1  KH0316                       UR079          30               1      0                  83.3      236.0       50.0         7                  5                                 Huaquerones
+226   QU0224             1  KH0230                       AS210          30               9      0                  86.7      395.0       50.0         5                 11                                        None
+522   QU0519             1  KH0534                       PE002          30               1      0                  96.7    28980.0     5340.0         2                 11                                  Pachacamac
+59    QU0061             1  KH0062                UR1051;AS051          30               8      5                  90.0      922.0      225.0         5                  4               Hacienda Ullujalla y Callengo
+155   QU0155             1  KH0159                UR1143;AS143          30               0      0                 100.0   362158.0    97357.0         9                  5                                         Ica
+403   QU0400             1  KH0415                       UR177          31              59      0                  90.3      307.0       39.0         1                  6                                 Chuquitanta
+372   QU0369             1  KH0385                       UR145          32              26      0                 100.0     8217.0     5005.0        28                  6                                       Acari
+496   QU0493             1  KH0508                       UR271          32              60      0                 100.0     8736.0     1760.0         4                  5                                   Incahuasi
+508   QU0505             1  KH0520                       UR282          32               0      0                  84.4      181.0       20.0         5                 15                  Huaca San Pedro, Armatambo
+185   QU0184             1  KH0189                       AS172          32              27      0                  96.9    51114.0    23500.0        12                  6                                  Pachacamac
+569   QU0566             1  KH0581                      PE051A          32               0      0                  84.4      334.0       80.0        10                  6                                        None
+49    QU0051             1  KH0052                       AS041          32              24      0                  93.8     1717.0      460.0        10                  6                                        None
+131   QU0131             1  KH0134                UR1120;AS120          32               4      0                 100.0   292175.0    43372.0         4                 10                                         Ica
+409   QU0406             1  KH0421                       UR183          33               0      0                  90.9    24534.0     8300.0         4                  9                      Chancay, Central Coast
+87    QU0087             1  KH0090                       AS077          33               0      0                  90.9      108.0       13.0         9                  5                                        None
+570   QU0567             1  KH0582                      PE051B          34               0      0                 100.0      249.0       70.0        12                  3                                        None
+135   QU0135             1  KH0138                UR1124;AS124          34               0      0                  85.3     1326.0      366.0         6                  3                                     Marquez
+420   QU0417             1  KH0432                       UR194          35              85      0                  97.1      743.0       80.0         4                  4                                         Ica
+150   QU0150             1  KH0154                UR1138;AS138          35               0      0                 100.0     4354.0      450.0         5                  6                                         Ica
+171   QU0171             1  KH0175                       AS159          35              18      0                 100.0      483.0       79.0         8                  3                       Between Ica and Pisco
+455   QU0452             1  KH0467                       UR230          35              23      0                  82.9      753.0      171.0         6                  4                                  Pachacamac
+260   QU0257             1  KH0264                       UR029          35              40      0                  88.6       64.0        7.0         7                  1                                      Atarco
+
+======== 4b. Modelo QU1001 ========
+                                                    0
+quipu_id                                       QU1001
+record_index                                        1
+n_cords_all                                        28
+n_level1                                           26
+n_pendants                                         26
+n_subsidiaries                                      2
+n_top                                               0
+n_markers                                           0
+n_neg_level                                         0
+max_level                                           2
+n_values_available                                 26
+pct_values_available                            100.0
+total_sum                                        4028
+max_value                                         500
+total_sum_with_subs                              4058
+n_groups                                            0
+n_distinct_colors                                   6
+pct_color_complete                              100.0
+order_min                                           1
+order_max                                          26
+order_dups                                          0
+order_gaps                                          0
+okr_id                                            NaN
+alias                 Huánuco (modern reconstruction)
+museum                                           None
+provenance                                       None
+color_pattern modelo: {'W': 13, 'AB': 6, 'W:KB': 2, 'KB': 2, 'GG': 2, 'BL': 1}
+spacing modelo: [2.0, 2.0, 4.0, 4.0, 4.0, 4.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 6.0, 6.0, 6.0, 2.0, nan]
+okr_group_id modelo (null): 28  okr_ids: ['[]']
+  percentil del modelo en n_pendants (26): 43.7
+  percentil del modelo en n_subsidiaries (2): 42.5
+  percentil del modelo en total_sum (4028): 73.9
+  percentil del modelo en max_value (500): 70.9
+  percentil del modelo en n_distinct_colors (6): 62.4
+
+======== 5. Consultas puntuales de verificacion ========
+
+-- guia KH0002 (niveles)
+   okr_level   n
+0          1  14
+1          2  16
+2          3   1
+
+-- QU0082 solo superiores
+   okr_level okr_classification   n
+0         -3               None  24
+1         -2               None  28
+2         -1                  T   8
+
+-- QU0002 orden repetido (T comparte ordinal)
+   recorded_order okr_classification  total_value               cord_id
+0               1               None           20  as1_as9:cord:3059003
+1               1                  T          117  as1_as9:cord:3059012
+2               2               None            8  as1_as9:cord:3059005
+3               3               None           10  as1_as9:cord:3059006
+4               4               None           50  as1_as9:cord:3059009
+5               5               None           16  as1_as9:cord:3059010
+6               6               None           13  as1_as9:cord:3059011
+
+-- registry: duplicados/reintroducidos
+    okr_id           other_names                                                                                                                         c
+0   KH0023                 AS022                                              This khipu was not initially entered into the OKR. It is re-introduced here.
+1   KH0033  AS031, UR1031, UR044  UR044 (KHIPU_ID 10001012) is an unfinished duplicate of AS031. The more complete  UR1031 (KHIPU_ID 1000097) is retained 
+2   KH0074              AS063(A)  Two khipus tied together. Split into AS063 and AS063B in the OKR, though initially recorded  by the Aschers only as AS06
+3   KH0077              AS065(A)  Two khipu fragments associated with each other by the Aschers. Split into AS065 and AS065B  in the OKR, though initially
+4   KH0080           AS067/MA029  This khipu is duplicated in the OKR as “AS067/MA029” (KHIPU_ID 1000371) and  “AS067/MA29” (KHIPU_ID 1000364). The former
+5   KH0140                 AS125                                                                                     This khipus is a duplicate of KH0483.
+6   KH0178     AS162(A), UR1162A  Two primary cords looped through each other. Split into AS162A and AS162B in the OKR,  though initially recorded by the 
+7   KH0198          AS181, UR236                                   Added museum accession number (previously N/A) from duplicate (UR236) entered into OKR.
+8   KH0199              AS182(A)  Split into AS182 and AS182B in OKR, though recorded by the Aschers only as AS182 (the  “B” khipu is actually a cord with
+9   KH0235                 AS215  Split into AS215 and AS215F in OKR, though recorded by the Aschers only as AS215. The  khipu is associated with two frag
+10  KH0259                 UR023  UR023, UR024, UR027, UR028, UR029, and UR057 are six khipus tied together. N/As are  used here for their accession numbe
+11  KH0483                 UR247                                                                                      This khipu is a duplicate of KH0140.
+12  KH0600                 QU012                                                  QU012 was not originally entered into the OKR. It is re-introduced here.
+
+-- khipu_main: notas de autenticidad/llave
+   OKR_NUM INVESTIGATOR_NUM quipu_id                                                                                                                                                                   n
+0   KH0273            UR041   QU0265                                             Cultural Affiliation "Inca? early nazca?" and in remarks, "Orig says 'early nazca' 'prob. made up' from Peabody Museum.
+1   KH0068           UR1057   QU0067    1. Construction note: Each of these knots has a short cord tied through it.  The cords are about 2.0 cm long and are color YB:0G (on P1, 2, 4, 65, 67, 85-88, 10
+2   KH0031            AS029   QU0030   1. The end of penant 43 is formed into a loop 1.0 cm long.\n2. Pendant 70 is mended at 5.5 cm. It appears to have been replaced upside down so the knot order is 
+3   KH0052            AS041   QU0051    1. By spacing there are 10 groups of 4, 4, 2, 4, 4, 4, 3, 3, 3, 1 pendants.  There is some consistancy of color pattern.  LD appears in 9 of the 10 groups in po
+4   KH0083      AS070/UR035   QU0080    1.  Provenance: One of a collection of four khipu originally in the collection of Percy Dahlsberg, in Arica, Chile.  These khipu were said to have been found in
+5   KH0108           UR1095   QU0105    No numerical interpretation is possible as the knot clusters do not conform to the base ten positional system.  Twenty-three different knot cluster orders are f
+6   KH0363            UR123   QU0347  1.   Sample is exchange from the Museum fur Volkerkunde, Berlin.\n2.   The markers on primary cord are thread-wrapped sections.\n3.   The primary cord is patched 
+7   KH0581          HP051 A   QU0566  1. The attachment of pendant 16 is a transversal variant of verso type. \n\n2. You cannot read the values because it is not applicable to the usual key of Inca kh
+8   KH0584            HP053   QU0569                                                              1. The values of this khipu cannot be read because the usual Inca khipu key system is not applicable. 
+9   KH0585            HP054   QU0570  1. On subsidiary 1.8 there may be more than the indicated 3 simple knots because the break is very close to the knot cluster. \n\n2. On pendants 4 and 5, the dark
+10  KH0499            UR263   QU0484  Second Kallanka, sector A, Subsector 1, UA 2, Unit 2K, UE 8\nObservations; \n1) Although fragmentary, this khipu was excavated by G Urton at Incahuasi. The fragme
+
+-- REGION Inka
+   INVESTIGATOR_NUM                REGION quipu_id
+0       AS070/UR035  "Inka, Playa Miller"   QU0080
+1              QU01  "Inka, Late Horizon"   QU0574
+2              QU03  "Inka, Late Horizon"   QU0576
+3              QU02  "Inka, Late Horizon"   QU0575
+4              QU04  "Inka, Late Horizon"   QU0577
+5              QU05  "Inka, Late Horizon"   QU0578
+6              QU06  "Inka, Late Horizon"   QU0579
+7              QU07  "Inka, Late Horizon"   QU0580
+8              QU08  "Inka, Late Horizon"   QU0581
+9              QU09  "Inka, Late Horizon"   QU0582
+10             QU10  "Inka, Late Horizon"   QU0583
+11             QU11  "Inka, Late Horizon"   QU0584
+12             QU13  "Inka, Late Horizon"   QU0586
+13             QU14  "Inka, Late Horizon"   QU0587
+14             QU15  "Inka, Late Horizon"   QU0588
+15             QU16  "Inka, Late Horizon"     None
+16             QU17  "Inka, Late Horizon"     None
+17             QU18  "Inka, Late Horizon"     None
+18             QU19  "Inka, Late Horizon"     None
+
+-- knot_cluster TOTAL_VALUE>0
+   pos      n
+0    0  60169
+
+-- canutos por QU
+  quipu_id    n
+0     None  212
+1   QU0368   24
+
+-- okr_cord fuera de inventario (quipu_id null)
+      n  khipus
+0  2378      33
+
+-- valor S por nivel decimal
+   TYPE_CODE  knot_value_type     n
+0         BL                2     9
+1         BL                9     4
+2         BL                3     1
+3          E                1  8267
+4          E               10    38
+5          E              100    24
+6          E                0    22
+7          E                2     3
+8          E              400     1
+9          E                6     1
+10        EE                1    70
+11        EE                2     4
+12        EE              100     1
+13         L                2  5718
+14         L                3  4096
+15         L                4  3965
+16         L                5  3721
+17         L                6  2932
+18         L                7  2365
+19         L                8  1860
+20         L                9  1286
+21         L               10   130
+22         L              100    47
+23         L               11    44
+24         L                0    43
+25         L               30    22
+26         L               12    19
+27         L               20    18
+28         L              200    15
+29         L               40    15
+30         L                1    13
+31         L               50    12
+32         L              300    11
+33         L               13    11
+34         L             1000     5
+35         L               60     5
+36         L              500     4
+37         L              400     4
+38         L              600     3
+39         L               80     3
+
+SPACING vs (START siguiente - END actual): pares 5484  coinciden (<=0.05cm): 3584  SPACING=0 con hueco>0.05: 160
+
+CSV escrito: C:\Users\LENOVO\Documents\home\Hackatones\Quipu\docs\kb\sources\corpus_ficha_summary.csv 589 filas

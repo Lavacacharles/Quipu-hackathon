@@ -1,0 +1,53 @@
+Se recolectaron fuentes de datos con quipus
+
+- falsos, tipos distintos, necesitan verificacion historica
+- 600 quipus
+
+Descripcion de la charla de quipus
+
+- el nudo es la unidad mínima de información
+- a la estructura de cuerdas anudadas y distintos ordenamientos como quipus
+- integrando el material y lógica de información definen al quipu
+- tiene una borla en el extremo inicial, es como una etiqueta
+- en el otro extremo hay un elemento envolvente, que enrolla el cordo de la estructura
+- el quipu mas grande tiene alrededor de 1800 cuerdas
+- de la recolección de quipus, las carácteristicas obtenidas son
+
+La tabla se lee por
+- distancia entre grupos
+- numero y ordenamiento entre cuerdas
+
+Objetivo
+generar formatos y ordenamientos que se relacionen con el modelo que proponen los organizadores
+
+Variables
+- posicion
+- color
+- anclaje
+
+Enfocare min 40, variables que deben ser explicables
+
+
+busqueda de documentos
+
+Registrar quipus
+Generar el algoritmo constructivio del quipu
+Buscar de testimonios del quipu
+Generar modelo
+Registrar en el estandar
+Contrastar con las bases de datos
+
+Existen dos tipos de cuerdas: estatales y locales
+En los locales, se divide la población en servicios estatales y locales
+Y en los servicios estatales, hay categorias y valores correlacionados
+
+Ejemplo
+- Las primeras dos cuerdas representan los registros sobre constructores de monumentos
+- Las segundas cuerdas representan los registros sobre los sirvientes de los constructores de monumentos
+- Luego otras cuerdas son los sirvientes de los incas
+
+Quota: identificar el patron de 6 categorias locales en los quipus
+
+Establecer la correlacion entre el modelo planteado y las bases de datos, segun patrones de las cuerdas y encontrar los casos mas representativos del modelo
+
+Profe buenas noches, felicidades

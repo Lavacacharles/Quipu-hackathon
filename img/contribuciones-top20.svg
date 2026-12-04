@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="10" y="24" font-size="16" font-weight="bold">Top 20: contribución w·s/Σw de cada variable a S_f (pesos por defecto)</text>
+<line x1="260.0" y1="44" x2="260.0" y2="570" stroke="#ddd"/>
+<text x="260.0" y="40" text-anchor="middle" fill="#555">0.0</text>
+<line x1="360.0" y1="44" x2="360.0" y2="570" stroke="#ddd"/>
+<text x="360.0" y="40" text-anchor="middle" fill="#555">0.1</text>
+<line x1="460.0" y1="44" x2="460.0" y2="570" stroke="#ddd"/>
+<text x="460.0" y="40" text-anchor="middle" fill="#555">0.2</text>
+<line x1="560.0" y1="44" x2="560.0" y2="570" stroke="#ddd"/>
+<text x="560.0" y="40" text-anchor="middle" fill="#555">0.3</text>
+<line x1="660.0" y1="44" x2="660.0" y2="570" stroke="#ddd"/>
+<text x="660.0" y="40" text-anchor="middle" fill="#555">0.4</text>
+<line x1="760.0" y1="44" x2="760.0" y2="570" stroke="#ddd"/>
+<text x="760.0" y="40" text-anchor="middle" fill="#555">0.5</text>
+<line x1="860.0" y1="44" x2="860.0" y2="570" stroke="#ddd"/>
+<text x="860.0" y="40" text-anchor="middle" fill="#555">0.6</text>
+<line x1="960.0" y1="44" x2="960.0" y2="570" stroke="#ddd"/>
+<text x="960.0" y="40" text-anchor="middle" fill="#555">0.7</text>
+<text x="254" y="67" text-anchor="end">1. QU0150#1 UR1138;AS138</text>
+<rect x="260.0" y="54" width="50.7" height="18" fill="#2a78b5"><title>s_align: 0.051</title></rect>
+<rect x="310.7" y="54" width="22.4" height="18" fill="#7fb2dc"><title>s_align_rel: 0.022</title></rect>
+<rect x="333.2" y="54" width="88.5" height="18" fill="#d1495b"><title>s_blocks12: 0.088</title></rect>
+<rect x="421.7" y="54" width="48.6" height="18" fill="#ef8f9b"><title>s_blocks5: 0.049</title></rect>
+<rect x="470.2" y="54" width="47.9" height="18" fill="#f4c0c7"><title>s_blocks7: 0.048</title></rect>
+<rect x="518.1" y="54" width="40.9" height="18" fill="#3a9d5d"><title>s_profile: 0.041</title></rect>
+<rect x="559.0" y="54" width="61.5" height="18" fill="#edae49"><title>s_pairs: 0.062</title></rect>
+<rect x="620.6" y="54" width="66.7" height="18" fill="#8c5aa8"><title>s_halves: 0.067</title></rect>
+<rect x="687.3" y="54" width="67.9" height="18" fill="#00798c"><title>s_round: 0.068</title></rect>
+<rect x="755.2" y="54" width="35.2" height="18" fill="#a26a42"><title>s_total: 0.035</title></rect>
+<rect x="790.5" y="54" width="37.4" height="18" fill="#c9a27e"><title>s_card: 0.037</title></rect>
+<rect x="827.8" y="54" width="44.7" height="18" fill="#e0cba8"><title>s_scale: 0.045</title></rect>
+<rect x="872.6" y="54" width="12.2" height="18" fill="#6b6b6b"><title>s_color_bound: 0.012</title></rect>
+<rect x="884.7" y="54" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="910.4" y="54" width="0.0" height="18" fill="#c8c8c8"><title>s_cycle: 0.000</title></rect>
+<text x="914.4" y="67" fill="#333">0.650</text>
+<text x="254" y="93" text-anchor="end">2. QU0442#1 UR219</text>
+<rect x="260.0" y="80" width="42.2" height="18" fill="#2a78b5"><title>s_align: 0.042</title></rect>
+<rect x="302.2" y="80" width="18.0" height="18" fill="#7fb2dc"><title>s_align_rel: 0.018</title></rect>
+<rect x="320.2" y="80" width="99.4" height="18" fill="#d1495b"><title>s_blocks12: 0.099</title></rect>
+<rect x="419.5" y="80" width="50.8" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="470.4" y="80" width="50.0" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="520.3" y="80" width="82.7" height="18" fill="#3a9d5d"><title>s_profile: 0.083</title></rect>
+<rect x="603.1" y="80" width="38.0" height="18" fill="#edae49"><title>s_pairs: 0.038</title></rect>
+<rect x="641.1" y="80" width="51.2" height="18" fill="#8c5aa8"><title>s_halves: 0.051</title></rect>
+<rect x="692.3" y="80" width="77.2" height="18" fill="#00798c"><title>s_round: 0.077</title></rect>
+<rect x="769.5" y="80" width="45.6" height="18" fill="#a26a42"><title>s_total: 0.046</title></rect>
+<rect x="815.1" y="80" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="815.1" y="80" width="32.2" height="18" fill="#e0cba8"><title>s_scale: 0.032</title></rect>
+<rect x="847.3" y="80" width="8.6" height="18" fill="#6b6b6b"><title>s_color_bound: 0.009</title></rect>
+<rect x="855.9" y="80" width="19.2" height="18" fill="#9b9b9b"><title>s_seriation: 0.019</title></rect>
+<rect x="875.2" y="80" width="18.7" height="18" fill="#c8c8c8"><title>s_cycle: 0.019</title></rect>
+<text x="897.9" y="93" fill="#333">0.634</text>
+<text x="254" y="119" text-anchor="end">3. QU0479#1 UR258</text>
+<rect x="260.0" y="106" width="42.2" height="18" fill="#2a78b5"><title>s_align: 0.042</title></rect>
+<rect x="302.2" y="106" width="28.5" height="18" fill="#7fb2dc"><title>s_align_rel: 0.028</title></rect>
+<rect x="330.7" y="106" width="92.8" height="18" fill="#d1495b"><title>s_blocks12: 0.093</title></rect>
+<rect x="423.5" y="106" width="51.0" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="474.5" y="106" width="49.7" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="524.2" y="106" width="91.9" height="18" fill="#3a9d5d"><title>s_profile: 0.092</title></rect>
+<rect x="616.1" y="106" width="31.6" height="18" fill="#edae49"><title>s_pairs: 0.032</title></rect>
+<rect x="647.6" y="106" width="44.2" height="18" fill="#8c5aa8"><title>s_halves: 0.044</title></rect>
+<rect x="691.8" y="106" width="38.7" height="18" fill="#00798c"><title>s_round: 0.039</title></rect>
+<rect x="730.5" y="106" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="781.8" y="106" width="25.7" height="18" fill="#c9a27e"><title>s_card: 0.026</title></rect>
+<rect x="807.4" y="106" width="31.4" height="18" fill="#e0cba8"><title>s_scale: 0.031</title></rect>
+<rect x="838.8" y="106" width="21.7" height="18" fill="#6b6b6b"><title>s_color_bound: 0.022</title></rect>
+<rect x="860.5" y="106" width="0.0" height="18" fill="#9b9b9b"><title>s_seriation: 0.000</title></rect>
+<rect x="860.5" y="106" width="22.7" height="18" fill="#c8c8c8"><title>s_cycle: 0.023</title></rect>
+<text x="887.2" y="119" fill="#333">0.623</text>
+<text x="254" y="145" text-anchor="end">4. QU0431#1 UR208</text>
+<rect x="260.0" y="132" width="31.3" height="18" fill="#2a78b5"><title>s_align: 0.031</title></rect>
+<rect x="291.3" y="132" width="30.2" height="18" fill="#7fb2dc"><title>s_align_rel: 0.030</title></rect>
+<rect x="321.5" y="132" width="98.2" height="18" fill="#d1495b"><title>s_blocks12: 0.098</title></rect>
+<rect x="419.7" y="132" width="51.1" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="470.8" y="132" width="50.6" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="521.4" y="132" width="84.3" height="18" fill="#3a9d5d"><title>s_profile: 0.084</title></rect>
+<rect x="605.7" y="132" width="72.4" height="18" fill="#edae49"><title>s_pairs: 0.072</title></rect>
+<rect x="678.1" y="132" width="34.1" height="18" fill="#8c5aa8"><title>s_halves: 0.034</title></rect>
+<rect x="712.3" y="132" width="66.1" height="18" fill="#00798c"><title>s_round: 0.066</title></rect>
+<rect x="778.4" y="132" width="45.8" height="18" fill="#a26a42"><title>s_total: 0.046</title></rect>
+<rect x="824.2" y="132" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="824.2" y="132" width="17.2" height="18" fill="#e0cba8"><title>s_scale: 0.017</title></rect>
+<rect x="841.4" y="132" width="5.9" height="18" fill="#6b6b6b"><title>s_color_bound: 0.006</title></rect>
+<rect x="847.2" y="132" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="872.9" y="132" width="8.8" height="18" fill="#c8c8c8"><title>s_cycle: 0.009</title></rect>
+<text x="885.7" y="145" fill="#333">0.622</text>
+<text x="254" y="171" text-anchor="end">5. QU0120#1 UR1109;AS109</text>
+<rect x="260.0" y="158" width="33.2" height="18" fill="#2a78b5"><title>s_align: 0.033</title></rect>
+<rect x="293.2" y="158" width="23.0" height="18" fill="#7fb2dc"><title>s_align_rel: 0.023</title></rect>
+<rect x="316.3" y="158" width="101.7" height="18" fill="#d1495b"><title>s_blocks12: 0.102</title></rect>
+<rect x="417.9" y="158" width="51.2" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="469.1" y="158" width="50.9" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="520.0" y="158" width="59.6" height="18" fill="#3a9d5d"><title>s_profile: 0.060</title></rect>
+<rect x="579.6" y="158" width="49.5" height="18" fill="#edae49"><title>s_pairs: 0.050</title></rect>
+<rect x="629.1" y="158" width="47.1" height="18" fill="#8c5aa8"><title>s_halves: 0.047</title></rect>
+<rect x="676.2" y="158" width="74.3" height="18" fill="#00798c"><title>s_round: 0.074</title></rect>
+<rect x="750.6" y="158" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="801.9" y="158" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="801.9" y="158" width="28.3" height="18" fill="#e0cba8"><title>s_scale: 0.028</title></rect>
+<rect x="830.2" y="158" width="5.0" height="18" fill="#6b6b6b"><title>s_color_bound: 0.005</title></rect>
+<rect x="835.2" y="158" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="860.9" y="158" width="9.6" height="18" fill="#c8c8c8"><title>s_cycle: 0.010</title></rect>
+<text x="874.4" y="171" fill="#333">0.610</text>
+<text x="254" y="197" text-anchor="end">6. QU0451#1 UR229</text>
+<rect x="260.0" y="184" width="46.8" height="18" fill="#2a78b5"><title>s_align: 0.047</title></rect>
+<rect x="306.8" y="184" width="29.2" height="18" fill="#7fb2dc"><title>s_align_rel: 0.029</title></rect>
+<rect x="336.0" y="184" width="98.8" height="18" fill="#d1495b"><title>s_blocks12: 0.099</title></rect>
+<rect x="434.8" y="184" width="50.6" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="485.4" y="184" width="50.2" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="535.6" y="184" width="97.9" height="18" fill="#3a9d5d"><title>s_profile: 0.098</title></rect>
+<rect x="633.5" y="184" width="34.2" height="18" fill="#edae49"><title>s_pairs: 0.034</title></rect>
+<rect x="667.7" y="184" width="48.0" height="18" fill="#8c5aa8"><title>s_halves: 0.048</title></rect>
+<rect x="715.7" y="184" width="34.3" height="18" fill="#00798c"><title>s_round: 0.034</title></rect>
+<rect x="750.0" y="184" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="801.3" y="184" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="801.3" y="184" width="13.7" height="18" fill="#e0cba8"><title>s_scale: 0.014</title></rect>
+<rect x="815.0" y="184" width="5.9" height="18" fill="#6b6b6b"><title>s_color_bound: 0.006</title></rect>
+<rect x="820.9" y="184" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="846.5" y="184" width="22.4" height="18" fill="#c8c8c8"><title>s_cycle: 0.022</title></rect>
+<text x="872.9" y="197" fill="#333">0.609</text>
+<text x="254" y="223" text-anchor="end">7. QU0400#1 UR177</text>
+<rect x="260.0" y="210" width="4.8" height="18" fill="#2a78b5"><title>s_align: 0.005</title></rect>
+<rect x="264.8" y="210" width="23.1" height="18" fill="#7fb2dc"><title>s_align_rel: 0.023</title></rect>
+<rect x="287.9" y="210" width="94.6" height="18" fill="#d1495b"><title>s_blocks12: 0.095</title></rect>
+<rect x="382.5" y="210" width="48.9" height="18" fill="#ef8f9b"><title>s_blocks5: 0.049</title></rect>
+<rect x="431.4" y="210" width="47.5" height="18" fill="#f4c0c7"><title>s_blocks7: 0.047</title></rect>
+<rect x="478.9" y="210" width="94.3" height="18" fill="#3a9d5d"><title>s_profile: 0.094</title></rect>
+<rect x="573.3" y="210" width="34.2" height="18" fill="#edae49"><title>s_pairs: 0.034</title></rect>
+<rect x="607.4" y="210" width="49.9" height="18" fill="#8c5aa8"><title>s_halves: 0.050</title></rect>
+<rect x="657.4" y="210" width="30.6" height="18" fill="#00798c"><title>s_round: 0.031</title></rect>
+<rect x="688.0" y="210" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="739.2" y="210" width="46.3" height="18" fill="#c9a27e"><title>s_card: 0.046</title></rect>
+<rect x="785.6" y="210" width="20.7" height="18" fill="#e0cba8"><title>s_scale: 0.021</title></rect>
+<rect x="806.3" y="210" width="16.8" height="18" fill="#6b6b6b"><title>s_color_bound: 0.017</title></rect>
+<rect x="823.0" y="210" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="848.7" y="210" width="17.2" height="18" fill="#c8c8c8"><title>s_cycle: 0.017</title></rect>
+<text x="869.8" y="223" fill="#333">0.606</text>
+<text x="254" y="249" text-anchor="end">8. QU0112#1 AS101-PART2</text>
+<rect x="260.0" y="236" width="36.2" height="18" fill="#2a78b5"><title>s_align: 0.036</title></rect>
+<rect x="296.2" y="236" width="19.2" height="18" fill="#7fb2dc"><title>s_align_rel: 0.019</title></rect>
+<rect x="315.3" y="236" width="88.8" height="18" fill="#d1495b"><title>s_blocks12: 0.089</title></rect>
+<rect x="404.1" y="236" width="47.3" height="18" fill="#ef8f9b"><title>s_blocks5: 0.047</title></rect>
+<rect x="451.4" y="236" width="47.3" height="18" fill="#f4c0c7"><title>s_blocks7: 0.047</title></rect>
+<rect x="498.7" y="236" width="60.1" height="18" fill="#3a9d5d"><title>s_profile: 0.060</title></rect>
+<rect x="558.8" y="236" width="44.0" height="18" fill="#edae49"><title>s_pairs: 0.044</title></rect>
+<rect x="602.7" y="236" width="28.3" height="18" fill="#8c5aa8"><title>s_halves: 0.028</title></rect>
+<rect x="631.0" y="236" width="62.3" height="18" fill="#00798c"><title>s_round: 0.062</title></rect>
+<rect x="693.3" y="236" width="32.3" height="18" fill="#a26a42"><title>s_total: 0.032</title></rect>
+<rect x="725.6" y="236" width="23.4" height="18" fill="#c9a27e"><title>s_card: 0.023</title></rect>
+<rect x="749.0" y="236" width="37.9" height="18" fill="#e0cba8"><title>s_scale: 0.038</title></rect>
+<rect x="786.9" y="236" width="23.2" height="18" fill="#6b6b6b"><title>s_color_bound: 0.023</title></rect>
+<rect x="810.1" y="236" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="835.7" y="236" width="22.8" height="18" fill="#c8c8c8"><title>s_cycle: 0.023</title></rect>
+<text x="862.5" y="249" fill="#333">0.598</text>
+<text x="254" y="275" text-anchor="end">9. QU0094#1 UR1084;AS084</text>
+<rect x="260.0" y="262" width="48.2" height="18" fill="#2a78b5"><title>s_align: 0.048</title></rect>
+<rect x="308.2" y="262" width="22.7" height="18" fill="#7fb2dc"><title>s_align_rel: 0.023</title></rect>
+<rect x="331.0" y="262" width="99.2" height="18" fill="#d1495b"><title>s_blocks12: 0.099</title></rect>
+<rect x="430.2" y="262" width="50.6" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="480.8" y="262" width="50.6" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="531.3" y="262" width="58.5" height="18" fill="#3a9d5d"><title>s_profile: 0.058</title></rect>
+<rect x="589.8" y="262" width="62.4" height="18" fill="#edae49"><title>s_pairs: 0.062</title></rect>
+<rect x="652.3" y="262" width="46.4" height="18" fill="#8c5aa8"><title>s_halves: 0.046</title></rect>
+<rect x="698.6" y="262" width="43.5" height="18" fill="#00798c"><title>s_round: 0.043</title></rect>
+<rect x="742.1" y="262" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="793.4" y="262" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="793.4" y="262" width="18.3" height="18" fill="#e0cba8"><title>s_scale: 0.018</title></rect>
+<rect x="811.7" y="262" width="5.0" height="18" fill="#6b6b6b"><title>s_color_bound: 0.005</title></rect>
+<rect x="816.6" y="262" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="842.3" y="262" width="16.1" height="18" fill="#c8c8c8"><title>s_cycle: 0.016</title></rect>
+<text x="862.4" y="275" fill="#333">0.598</text>
+<text x="254" y="301" text-anchor="end">10. QU0572#1 PE056</text>
+<rect x="260.0" y="288" width="39.4" height="18" fill="#2a78b5"><title>s_align: 0.039</title></rect>
+<rect x="299.4" y="288" width="25.9" height="18" fill="#7fb2dc"><title>s_align_rel: 0.026</title></rect>
+<rect x="325.3" y="288" width="100.4" height="18" fill="#d1495b"><title>s_blocks12: 0.100</title></rect>
+<rect x="425.7" y="288" width="50.9" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="476.6" y="288" width="50.8" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="527.5" y="288" width="92.3" height="18" fill="#3a9d5d"><title>s_profile: 0.092</title></rect>
+<rect x="619.8" y="288" width="59.8" height="18" fill="#edae49"><title>s_pairs: 0.060</title></rect>
+<rect x="679.6" y="288" width="47.1" height="18" fill="#8c5aa8"><title>s_halves: 0.047</title></rect>
+<rect x="726.7" y="288" width="32.2" height="18" fill="#00798c"><title>s_round: 0.032</title></rect>
+<rect x="758.9" y="288" width="40.1" height="18" fill="#a26a42"><title>s_total: 0.040</title></rect>
+<rect x="799.0" y="288" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="799.0" y="288" width="5.0" height="18" fill="#e0cba8"><title>s_scale: 0.005</title></rect>
+<rect x="804.0" y="288" width="5.5" height="18" fill="#6b6b6b"><title>s_color_bound: 0.006</title></rect>
+<rect x="809.5" y="288" width="24.0" height="18" fill="#9b9b9b"><title>s_seriation: 0.024</title></rect>
+<rect x="833.5" y="288" width="23.1" height="18" fill="#c8c8c8"><title>s_cycle: 0.023</title></rect>
+<text x="860.7" y="301" fill="#333">0.597</text>
+<text x="254" y="327" text-anchor="end">11. QU0416#1 UR193</text>
+<rect x="260.0" y="314" width="23.7" height="18" fill="#2a78b5"><title>s_align: 0.024</title></rect>
+<rect x="283.7" y="314" width="31.0" height="18" fill="#7fb2dc"><title>s_align_rel: 0.031</title></rect>
+<rect x="314.6" y="314" width="99.5" height="18" fill="#d1495b"><title>s_blocks12: 0.100</title></rect>
+<rect x="414.1" y="314" width="50.5" height="18" fill="#ef8f9b"><title>s_blocks5: 0.050</title></rect>
+<rect x="464.6" y="314" width="50.1" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="514.7" y="314" width="90.5" height="18" fill="#3a9d5d"><title>s_profile: 0.091</title></rect>
+<rect x="605.2" y="314" width="31.6" height="18" fill="#edae49"><title>s_pairs: 0.032</title></rect>
+<rect x="636.7" y="314" width="50.8" height="18" fill="#8c5aa8"><title>s_halves: 0.051</title></rect>
+<rect x="687.6" y="314" width="34.6" height="18" fill="#00798c"><title>s_round: 0.035</title></rect>
+<rect x="722.2" y="314" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="773.5" y="314" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="773.5" y="314" width="33.6" height="18" fill="#e0cba8"><title>s_scale: 0.034</title></rect>
+<rect x="807.1" y="314" width="7.1" height="18" fill="#6b6b6b"><title>s_color_bound: 0.007</title></rect>
+<rect x="814.3" y="314" width="17.1" height="18" fill="#9b9b9b"><title>s_seriation: 0.017</title></rect>
+<rect x="831.4" y="314" width="25.0" height="18" fill="#c8c8c8"><title>s_cycle: 0.025</title></rect>
+<text x="860.3" y="327" fill="#333">0.596</text>
+<text x="254" y="353" text-anchor="end">12. QU0552#1 PE037</text>
+<rect x="260.0" y="340" width="33.1" height="18" fill="#2a78b5"><title>s_align: 0.033</title></rect>
+<rect x="293.1" y="340" width="18.5" height="18" fill="#7fb2dc"><title>s_align_rel: 0.019</title></rect>
+<rect x="311.6" y="340" width="83.0" height="18" fill="#d1495b"><title>s_blocks12: 0.083</title></rect>
+<rect x="394.7" y="340" width="48.7" height="18" fill="#ef8f9b"><title>s_blocks5: 0.049</title></rect>
+<rect x="443.3" y="340" width="48.5" height="18" fill="#f4c0c7"><title>s_blocks7: 0.049</title></rect>
+<rect x="491.8" y="340" width="35.1" height="18" fill="#3a9d5d"><title>s_profile: 0.035</title></rect>
+<rect x="526.9" y="340" width="38.5" height="18" fill="#edae49"><title>s_pairs: 0.038</title></rect>
+<rect x="565.4" y="340" width="48.7" height="18" fill="#8c5aa8"><title>s_halves: 0.049</title></rect>
+<rect x="614.1" y="340" width="59.2" height="18" fill="#00798c"><title>s_round: 0.059</title></rect>
+<rect x="673.3" y="340" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="724.6" y="340" width="51.3" height="18" fill="#c9a27e"><title>s_card: 0.051</title></rect>
+<rect x="775.9" y="340" width="16.0" height="18" fill="#e0cba8"><title>s_scale: 0.016</title></rect>
+<rect x="791.8" y="340" width="14.0" height="18" fill="#6b6b6b"><title>s_color_bound: 0.014</title></rect>
+<rect x="805.8" y="340" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="831.4" y="340" width="23.9" height="18" fill="#c8c8c8"><title>s_cycle: 0.024</title></rect>
+<text x="859.3" y="353" fill="#333">0.595</text>
+<text x="254" y="379" text-anchor="end">13. QU0399#1 UR176</text>
+<rect x="260.0" y="366" width="46.4" height="18" fill="#2a78b5"><title>s_align: 0.046</title></rect>
+<rect x="306.4" y="366" width="24.1" height="18" fill="#7fb2dc"><title>s_align_rel: 0.024</title></rect>
+<rect x="330.4" y="366" width="100.9" height="18" fill="#d1495b"><title>s_blocks12: 0.101</title></rect>
+<rect x="431.4" y="366" width="50.9" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="482.2" y="366" width="50.7" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="532.9" y="366" width="58.0" height="18" fill="#3a9d5d"><title>s_profile: 0.058</title></rect>
+<rect x="591.0" y="366" width="34.2" height="18" fill="#edae49"><title>s_pairs: 0.034</title></rect>
+<rect x="625.2" y="366" width="50.3" height="18" fill="#8c5aa8"><title>s_halves: 0.050</title></rect>
+<rect x="675.5" y="366" width="39.7" height="18" fill="#00798c"><title>s_round: 0.040</title></rect>
+<rect x="715.1" y="366" width="48.1" height="18" fill="#a26a42"><title>s_total: 0.048</title></rect>
+<rect x="763.3" y="366" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="763.3" y="366" width="44.2" height="18" fill="#e0cba8"><title>s_scale: 0.044</title></rect>
+<rect x="807.5" y="366" width="8.2" height="18" fill="#6b6b6b"><title>s_color_bound: 0.008</title></rect>
+<rect x="815.7" y="366" width="19.2" height="18" fill="#9b9b9b"><title>s_seriation: 0.019</title></rect>
+<rect x="834.9" y="366" width="19.4" height="18" fill="#c8c8c8"><title>s_cycle: 0.019</title></rect>
+<text x="858.3" y="379" fill="#333">0.594</text>
+<text x="254" y="405" text-anchor="end">14. QU0273#1 UR053B</text>
+<rect x="260.0" y="392" width="21.1" height="18" fill="#2a78b5"><title>s_align: 0.021</title></rect>
+<rect x="281.1" y="392" width="28.8" height="18" fill="#7fb2dc"><title>s_align_rel: 0.029</title></rect>
+<rect x="309.9" y="392" width="98.5" height="18" fill="#d1495b"><title>s_blocks12: 0.099</title></rect>
+<rect x="408.4" y="392" width="50.6" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="459.0" y="392" width="50.5" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="509.5" y="392" width="92.6" height="18" fill="#3a9d5d"><title>s_profile: 0.093</title></rect>
+<rect x="602.1" y="392" width="0.0" height="18" fill="#edae49"><title>s_pairs: 0.000</title></rect>
+<rect x="602.1" y="392" width="49.8" height="18" fill="#8c5aa8"><title>s_halves: 0.050</title></rect>
+<rect x="651.8" y="392" width="32.7" height="18" fill="#00798c"><title>s_round: 0.033</title></rect>
+<rect x="684.5" y="392" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="735.8" y="392" width="35.3" height="18" fill="#c9a27e"><title>s_card: 0.035</title></rect>
+<rect x="771.1" y="392" width="35.5" height="18" fill="#e0cba8"><title>s_scale: 0.036</title></rect>
+<rect x="806.6" y="392" width="12.0" height="18" fill="#6b6b6b"><title>s_color_bound: 0.012</title></rect>
+<rect x="818.6" y="392" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="844.3" y="392" width="8.1" height="18" fill="#c8c8c8"><title>s_cycle: 0.008</title></rect>
+<text x="856.4" y="405" fill="#333">0.592</text>
+<text x="254" y="431" text-anchor="end">15. QU0087#1 AS077</text>
+<rect x="260.0" y="418" width="0.0" height="18" fill="#2a78b5"><title>s_align: 0.000</title></rect>
+<rect x="260.0" y="418" width="18.0" height="18" fill="#7fb2dc"><title>s_align_rel: 0.018</title></rect>
+<rect x="278.0" y="418" width="92.8" height="18" fill="#d1495b"><title>s_blocks12: 0.093</title></rect>
+<rect x="370.8" y="418" width="50.3" height="18" fill="#ef8f9b"><title>s_blocks5: 0.050</title></rect>
+<rect x="421.1" y="418" width="50.1" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="471.2" y="418" width="63.6" height="18" fill="#3a9d5d"><title>s_profile: 0.064</title></rect>
+<rect x="534.8" y="418" width="68.4" height="18" fill="#edae49"><title>s_pairs: 0.068</title></rect>
+<rect x="603.2" y="418" width="51.2" height="18" fill="#8c5aa8"><title>s_halves: 0.051</title></rect>
+<rect x="654.4" y="418" width="31.4" height="18" fill="#00798c"><title>s_round: 0.031</title></rect>
+<rect x="685.8" y="418" width="38.9" height="18" fill="#a26a42"><title>s_total: 0.039</title></rect>
+<rect x="724.8" y="418" width="41.7" height="18" fill="#c9a27e"><title>s_card: 0.042</title></rect>
+<rect x="766.5" y="418" width="25.2" height="18" fill="#e0cba8"><title>s_scale: 0.025</title></rect>
+<rect x="791.7" y="418" width="12.8" height="18" fill="#6b6b6b"><title>s_color_bound: 0.013</title></rect>
+<rect x="804.5" y="418" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="830.1" y="418" width="21.8" height="18" fill="#c8c8c8"><title>s_cycle: 0.022</title></rect>
+<text x="856.0" y="431" fill="#333">0.592</text>
+<text x="254" y="457" text-anchor="end">16. QU0450#1 UR228</text>
+<rect x="260.0" y="444" width="39.1" height="18" fill="#2a78b5"><title>s_align: 0.039</title></rect>
+<rect x="299.1" y="444" width="20.4" height="18" fill="#7fb2dc"><title>s_align_rel: 0.020</title></rect>
+<rect x="319.6" y="444" width="99.5" height="18" fill="#d1495b"><title>s_blocks12: 0.100</title></rect>
+<rect x="419.1" y="444" width="50.1" height="18" fill="#ef8f9b"><title>s_blocks5: 0.050</title></rect>
+<rect x="469.2" y="444" width="50.1" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="519.3" y="444" width="94.8" height="18" fill="#3a9d5d"><title>s_profile: 0.095</title></rect>
+<rect x="614.1" y="444" width="43.2" height="18" fill="#edae49"><title>s_pairs: 0.043</title></rect>
+<rect x="657.3" y="444" width="50.5" height="18" fill="#8c5aa8"><title>s_halves: 0.051</title></rect>
+<rect x="707.8" y="444" width="68.2" height="18" fill="#00798c"><title>s_round: 0.068</title></rect>
+<rect x="776.0" y="444" width="0.0" height="18" fill="#a26a42"><title>s_total: 0.000</title></rect>
+<rect x="776.0" y="444" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="776.0" y="444" width="39.2" height="18" fill="#e0cba8"><title>s_scale: 0.039</title></rect>
+<rect x="815.2" y="444" width="7.4" height="18" fill="#6b6b6b"><title>s_color_bound: 0.007</title></rect>
+<rect x="822.6" y="444" width="24.2" height="18" fill="#9b9b9b"><title>s_seriation: 0.024</title></rect>
+<rect x="846.8" y="444" width="4.2" height="18" fill="#c8c8c8"><title>s_cycle: 0.004</title></rect>
+<text x="855.0" y="457" fill="#333">0.591</text>
+<text x="254" y="483" text-anchor="end">17. QU0308#1 UR085</text>
+<rect x="260.0" y="470" width="44.7" height="18" fill="#2a78b5"><title>s_align: 0.045</title></rect>
+<rect x="304.7" y="470" width="27.4" height="18" fill="#7fb2dc"><title>s_align_rel: 0.027</title></rect>
+<rect x="332.1" y="470" width="93.3" height="18" fill="#d1495b"><title>s_blocks12: 0.093</title></rect>
+<rect x="425.4" y="470" width="50.9" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="476.2" y="470" width="49.7" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="525.9" y="470" width="73.2" height="18" fill="#3a9d5d"><title>s_profile: 0.073</title></rect>
+<rect x="599.1" y="470" width="31.6" height="18" fill="#edae49"><title>s_pairs: 0.032</title></rect>
+<rect x="630.6" y="470" width="50.1" height="18" fill="#8c5aa8"><title>s_halves: 0.050</title></rect>
+<rect x="680.8" y="470" width="38.3" height="18" fill="#00798c"><title>s_round: 0.038</title></rect>
+<rect x="719.0" y="470" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="770.3" y="470" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="770.3" y="470" width="19.2" height="18" fill="#e0cba8"><title>s_scale: 0.019</title></rect>
+<rect x="789.5" y="470" width="4.9" height="18" fill="#6b6b6b"><title>s_color_bound: 0.005</title></rect>
+<rect x="794.4" y="470" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="820.0" y="470" width="25.0" height="18" fill="#c8c8c8"><title>s_cycle: 0.025</title></rect>
+<text x="849.0" y="483" fill="#333">0.585</text>
+<text x="254" y="509" text-anchor="end">18. QU0187#1 UR1175;AS175</text>
+<rect x="260.0" y="496" width="38.2" height="18" fill="#2a78b5"><title>s_align: 0.038</title></rect>
+<rect x="298.2" y="496" width="21.7" height="18" fill="#7fb2dc"><title>s_align_rel: 0.022</title></rect>
+<rect x="320.0" y="496" width="100.4" height="18" fill="#d1495b"><title>s_blocks12: 0.100</title></rect>
+<rect x="420.4" y="496" width="51.0" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="471.3" y="496" width="50.9" height="18" fill="#f4c0c7"><title>s_blocks7: 0.051</title></rect>
+<rect x="522.3" y="496" width="90.4" height="18" fill="#3a9d5d"><title>s_profile: 0.090</title></rect>
+<rect x="612.7" y="496" width="34.2" height="18" fill="#edae49"><title>s_pairs: 0.034</title></rect>
+<rect x="646.9" y="496" width="49.8" height="18" fill="#8c5aa8"><title>s_halves: 0.050</title></rect>
+<rect x="696.6" y="496" width="47.6" height="18" fill="#00798c"><title>s_round: 0.048</title></rect>
+<rect x="744.2" y="496" width="51.3" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="795.5" y="496" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="795.5" y="496" width="18.6" height="18" fill="#e0cba8"><title>s_scale: 0.019</title></rect>
+<rect x="814.1" y="496" width="5.2" height="18" fill="#6b6b6b"><title>s_color_bound: 0.005</title></rect>
+<rect x="819.4" y="496" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="845.0" y="496" width="0.0" height="18" fill="#c8c8c8"><title>s_cycle: 0.000</title></rect>
+<text x="849.0" y="509" fill="#333">0.585</text>
+<text x="254" y="535" text-anchor="end">19. QU0425#1 UR202</text>
+<rect x="260.0" y="522" width="35.6" height="18" fill="#2a78b5"><title>s_align: 0.036</title></rect>
+<rect x="295.6" y="522" width="19.0" height="18" fill="#7fb2dc"><title>s_align_rel: 0.019</title></rect>
+<rect x="314.6" y="522" width="92.7" height="18" fill="#d1495b"><title>s_blocks12: 0.093</title></rect>
+<rect x="407.3" y="522" width="50.8" height="18" fill="#ef8f9b"><title>s_blocks5: 0.051</title></rect>
+<rect x="458.0" y="522" width="46.9" height="18" fill="#f4c0c7"><title>s_blocks7: 0.047</title></rect>
+<rect x="504.9" y="522" width="71.5" height="18" fill="#3a9d5d"><title>s_profile: 0.072</title></rect>
+<rect x="576.5" y="522" width="34.2" height="18" fill="#edae49"><title>s_pairs: 0.034</title></rect>
+<rect x="610.7" y="522" width="47.1" height="18" fill="#8c5aa8"><title>s_halves: 0.047</title></rect>
+<rect x="657.8" y="522" width="61.5" height="18" fill="#00798c"><title>s_round: 0.062</title></rect>
+<rect x="719.3" y="522" width="49.6" height="18" fill="#a26a42"><title>s_total: 0.050</title></rect>
+<rect x="768.9" y="522" width="0.0" height="18" fill="#c9a27e"><title>s_card: 0.000</title></rect>
+<rect x="768.9" y="522" width="16.8" height="18" fill="#e0cba8"><title>s_scale: 0.017</title></rect>
+<rect x="785.8" y="522" width="7.0" height="18" fill="#6b6b6b"><title>s_color_bound: 0.007</title></rect>
+<rect x="792.7" y="522" width="25.6" height="18" fill="#9b9b9b"><title>s_seriation: 0.026</title></rect>
+<rect x="818.4" y="522" width="24.7" height="18" fill="#c8c8c8"><title>s_cycle: 0.025</title></rect>
+<text x="847.0" y="535" fill="#333">0.583</text>
+<text x="254" y="561" text-anchor="end">20. QU0269#1 UR047</text>
+<rect x="260.0" y="548" width="3.9" height="18" fill="#2a78b5"><title>s_align: 0.004</title></rect>
+<rect x="263.9" y="548" width="14.2" height="18" fill="#7fb2dc"><title>s_align_rel: 0.014</title></rect>
+<rect x="278.1" y="548" width="97.6" height="18" fill="#d1495b"><title>s_blocks12: 0.098</title></rect>
+<rect x="375.7" y="548" width="49.8" height="18" fill="#ef8f9b"><title>s_blocks5: 0.050</title></rect>
+<rect x="425.5" y="548" width="49.6" height="18" fill="#f4c0c7"><title>s_blocks7: 0.050</title></rect>
+<rect x="475.1" y="548" width="61.6" height="18" fill="#3a9d5d"><title>s_profile: 0.062</title></rect>
+<rect x="536.7" y="548" width="42.7" height="18" fill="#edae49"><title>s_pairs: 0.043</title></rect>
+<rect x="579.5" y="548" width="50.9" height="18" fill="#8c5aa8"><title>s_halves: 0.051</title></rect>
+<rect x="630.4" y="548" width="55.0" height="18" fill="#00798c"><title>s_round: 0.055</title></rect>
+<rect x="685.4" y="548" width="51.1" height="18" fill="#a26a42"><title>s_total: 0.051</title></rect>
+<rect x="736.5" y="548" width="22.1" height="18" fill="#c9a27e"><title>s_card: 0.022</title></rect>
+<rect x="758.6" y="548" width="28.2" height="18" fill="#e0cba8"><title>s_scale: 0.028</title></rect>
+<rect x="786.8" y="548" width="9.5" height="18" fill="#6b6b6b"><title>s_color_bound: 0.010</title></rect>
+<rect x="796.4" y="548" width="20.5" height="18" fill="#9b9b9b"><title>s_seriation: 0.021</title></rect>
+<rect x="816.9" y="548" width="25.4" height="18" fill="#c8c8c8"><title>s_cycle: 0.025</title></rect>
+<text x="846.2" y="561" fill="#333">0.582</text>
+<rect x="20" y="580" width="12" height="12" fill="#2a78b5"/><text x="36" y="591">s_align (P01)</text>
+<rect x="230" y="580" width="12" height="12" fill="#7fb2dc"/><text x="246" y="591">s_align_rel (P01)</text>
+<rect x="440" y="580" width="12" height="12" fill="#d1495b"/><text x="456" y="591">s_blocks12 (P05)</text>
+<rect x="650" y="580" width="12" height="12" fill="#ef8f9b"/><text x="666" y="591">s_blocks5 (P05)</text>
+<rect x="860" y="580" width="12" height="12" fill="#f4c0c7"/><text x="876" y="591">s_blocks7 (P05)</text>
+<rect x="20" y="600" width="12" height="12" fill="#3a9d5d"/><text x="36" y="611">s_profile (P02)</text>
+<rect x="230" y="600" width="12" height="12" fill="#edae49"/><text x="246" y="611">s_pairs (P03)</text>
+<rect x="440" y="600" width="12" height="12" fill="#8c5aa8"/><text x="456" y="611">s_halves (P04)</text>
+<rect x="650" y="600" width="12" height="12" fill="#00798c"/><text x="666" y="611">s_round (P06)</text>
+<rect x="860" y="600" width="12" height="12" fill="#a26a42"/><text x="876" y="611">s_total (P07)</text>
+<rect x="20" y="620" width="12" height="12" fill="#c9a27e"/><text x="36" y="631">s_card (P08)</text>
+<rect x="230" y="620" width="12" height="12" fill="#e0cba8"/><text x="246" y="631">s_scale (P09)</text>
+<rect x="440" y="620" width="12" height="12" fill="#6b6b6b"/><text x="456" y="631">s_color_bound (P12)</text>
+<rect x="650" y="620" width="12" height="12" fill="#9b9b9b"/><text x="666" y="631">s_seriation (P13)</text>
+<rect x="860" y="620" width="12" height="12" fill="#c8c8c8"/><text x="876" y="631">s_cycle (P14)</text>
+</svg>

@@ -1,0 +1,6 @@
+# Preserve original research assets byte for byte and display binary diffs.
+*.pdf binary
+*.png binary
+*.sqlite binary
+dataset/processed/visual-search.json binary
+dataset/processed/group-patterns.json binary

@@ -1,0 +1,159 @@
+% Level 1 (question 1, secondary): per-variable compatibility with the model, and the viewer's group similarity.
+% Numbers come from the "level1" block of data/results-snapshot.json (src/quipu/ in the Level 1 workspace).
+\section{Level 1: compatibility with the model, variable by variable}
+\label{sec:approach2}
+\label{sec:level1}
+Approach~1 asks whether one fixed shape is more common than chance. Question~1 asks something else: \emph{which
+quipus show structural, numerical and color patterns compatible with the model?} \cite{rules}. We treat it as a
+secondary question and answer it descriptively. Every record gets a similarity to the model for each variable
+separately, together with the evidence behind it. The overall score is a weighted mean whose terms can be read one by
+one. No significance is claimed here: the permutation null for this score has not been run
+(Section~\ref{sec:level1limits}).
+
+\subsection{Unit, filters and reference}
+The unit is the catalog record: a QU identifier plus its record index, because one QU can hold more than one record.
+There are \RLevelOneRecords{} records, \RLevelOneRecordsWithPendants{} of them with pendants, read from the Medium
+edition without modification. Pendants are level-one cords. Top cords, markers and broken-cord classes are excluded, and cords are
+ordered by recorded order. Subsidiaries are aggregated separately and never added to their pendant's value. A cord
+without knots is missing, not zero. Colors are recoded by order of first appearance within each record (A, B,
+C\ldots), so absolute color codes are never compared across quipus. A record is \emph{evaluable} when at least
+\RLevelOneEvaluableMinPct\,\% of its pendants have a value and it is not a flagged duplicate (QU0468 repeats QU0137).
+That leaves \RLevelOneEvaluable{} evaluable and \RLevelOneNotEvaluable{} not evaluable. The reference is QU1001 with
+\RLevelOneModelPendants{} pendants and total \RLevelOneModelTotal{}. Its subsidiaries are corrected to the organizers'
+slide, and it is divided into \RLevelOneModelBlocks{} service blocks, B01--B12. Murra's reading of the same account
+(total \RLevelOneMurraTotal) is kept as an alternative reference.
+
+\subsection{Method}
+For each record we compute \RLevelOneIntrinsicVariables{} intrinsic variables: counts, total, scale, roundness,
+equal neighbours, profile, halves, internal sums, relative color and leading digits. From them we derive
+\RLevelOneSimilarities{} similarities to the model, each in $[0,1]$ and each stored with its evidence.
+\begin{itemize}
+  \item \textbf{Sequence.} A tolerant local alignment of the value sequence, in the style of Smith--Waterman.
+    A pair counts fully when the two values are within $\pm\RLevelOneAlignTolerancePct\,\%$. Both reading
+    directions are tried, gaps are cheap, and the score is normalized by the model's own alignment score. Rescaled
+    alignment, the log profile in ten bins, equal pairs at homologous positions, and the two halves complete the
+    order-dependent group.
+  \item \textbf{Blocks.} An optimal segmentation of the record into the \RLevelOneModelBlocks{} blocks by dynamic
+    programming, compared on proportions of the total. Coarser levels of 5 and 7 blocks share one weight with it.
+  \item \textbf{Distribution.} Roundness (shares of multiples of 10, 20, 40 and 100), total, number of cords and
+    scale.
+  \item \textbf{Relative color.} Agreement of color changes with the record's own block boundaries, seriation and
+    cycle.
+\end{itemize}
+The score $S$ is the weighted mean of the similarities: weight \RLevelOneWeightCore{} for the core variables,
+\RLevelOneWeightSupport{} for supporting ones and \RLevelOneWeightColor{} for color. Each variable's contribution
+$w_j s_j / \sum w$ is reported, so a rank can be read term by term. A similarity that cannot be measured adds zero and
+is counted separately. The weights were fixed before the ranking was computed and were not fitted to it.
+
+\subsection{Validation}
+\begin{itemize}
+  \item \textbf{Self and shuffled.} The model against itself scores \RLevelOneSelfScore{} on all
+    \RLevelOneSimilarities{} variables. Shuffling its order lowers the order variables (mean of ten shuffles:
+    alignment \RLevelOneShuffledAlign, equal pairs \RLevelOneShuffledPairs) and leaves the distribution variables at
+    \RLevelOneSelfScore. The score therefore separates order from distribution, as intended.
+  \item \textbf{Alternative reading.} Murra's version of the account scores $S=\RLevelOneMurraScore$ against the
+    official model.
+  \item \textbf{Known related quipus.} The same alignment, quipu against quipu, separates \RLevelOneKnownPairsDetected{}
+    of \RLevelOneKnownPairs{} published relations from shuffles of their own values (\pv{\RLevelOneKnownPairsP}, the
+    smallest value with \RLevelOneKnownPairsPermutations{} shuffles). The relations are the Puruchuco accounts, the
+    duplicate QU0137/QU0468, and pairs from Urton~\cite{urton2005}. The two misses are expected. The Puruchuco
+    relation between levels is one of sums, not of sequence, and the alignment cannot see it. Against
+    \RLevelOneRandomPairs{} random pairs (median \RLevelOneRandomMedian, 95th percentile \RLevelOneRandomPNineFive,
+    maximum \RLevelOneRandomMax), a single high alignment can occur by chance between short records.
+\end{itemize}
+
+\subsection{Results}
+\begin{table}[t]
+\centering\small
+\caption{Level 1: the five evaluable records closest to the Huánuco model by per-variable similarity $S$ (model
+\RLevelOneSelfScore, Murra's reading \RLevelOneMurraScore). Aligned: pendant pairs within
+$\pm\RLevelOneAlignTolerancePct\,\%$ over pairs aligned. Descriptive ranks, with no permutation null.}
+\label{tab:level1}
+\begin{tabular}{@{}rlllcc@{}}
+\toprule
+\# & Quipu & Alias & Provenance & $S$ & Aligned \\
+\midrule
+\RLevelOneTopRows
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=13cm, y=.62cm]
+  \foreach \v in {0,.1,.2,.3,.4,.5,.6,.7} {
+    \draw[inkfaint] (\v,-.5) -- (\v,-5.5);
+    \node[below, font=\scriptsize, color=inkmuted] at (\v,-5.5) {\v};
+  }
+  \RLevelOneContribBars
+  \node[font=\footnotesize] at (.35,-6.35) {contribution $w_j s_j/\sum w$ to the score $S$};
+\end{tikzpicture}\par\vspace{.2em}
+\levelonelegend
+\caption{Where each Level 1 score comes from: contributions of five variable families for the top five records
+(Table~\ref{tab:level1}). The bar length is the score $S$. The block family is the one with a known size bias
+(Section~\ref{sec:level1limits}).}
+\label{fig:level1}
+\end{figure}
+
+The scores of the \RLevelOneEvaluable{} evaluable records have a median of \RLevelOneScoreMedian{} and a 75th
+percentile of \RLevelOneScorePSevenFive. The maximum is \RLevelOneScoreMax, far from the model (\RLevelOneSelfScore)
+and from Murra's reading (\RLevelOneMurraScore). \textbf{Compatibility is partial and comes in stretches}; no record is
+a copy of the model, which agrees with the absence of the full template in Approach~1.
+
+\textbf{The leading case.} \RLevelOneTopQuipu\,/\,\RLevelOneTopOkr{} (\RLevelOneTopAlias, \RLevelOneTopProvenance;
+\RLevelOneTopPendants{} pendants, all with values, total \RLevelOneTopTotal) scores \RLevelOneTopScore. Its
+alignment follows the model \emph{in order} from block \RLevelOneTopBlocksFirst{} to \RLevelOneTopBlocksLast, with
+\RLevelOneTopWithin{} of \RLevelOneTopAligned{} aligned pendants within $\pm\RLevelOneAlignTolerancePct\,\%$:
+\RLevelOneTopExampleGarrisonsCandidate{} against \RLevelOneTopExampleGarrisonsModel{} (garrisons),
+\RLevelOneTopExampleWeaversCandidate{} against \RLevelOneTopExampleWeaversModel{} (weavers),
+\RLevelOneTopExampleHerdersCandidate{} against \RLevelOneTopExampleHerdersModel{} (herders),
+\RLevelOneTopExampleProducersCandidate{} against \RLevelOneTopExampleProducersModel{} (producers and hunters), and
+\RLevelOneTopExampleTamboCandidate{} against \RLevelOneTopExampleTamboModel{} (tambo and other local services). Its
+color cycle and profile lower the score. It is a shifted, tolerant stretch of the model, not the whole account.
+
+\textbf{Stability.} Of the default top \RLevelOneSensitivityOf, \RLevelOneSensitivityNoColor{} stay in the top
+\RLevelOneSensitivityOf{} without color, \RLevelOneSensitivityCoreOnly{} with core variables only,
+\RLevelOneSensitivityOrderOnly{} with order variables only, \RLevelOneSensitivityEqualWeights{} with equal weights,
+and \RLevelOneSensitivityBlocksOnly{} with blocks only. The leaders owe more to order than to the blocks.
+
+\textbf{Against Approach~1.} The two approaches answer different questions and mostly disagree. The Level~2 leader,
+QU0124\,/\,KH0127, ranks \RLevelOneLevelTwoCandidatesKhZeroOneTwoSevenRank{} here ($S=\RLevelOneLevelTwoCandidatesKhZeroOneTwoSevenScore$).
+The other four Level~2 candidates rank between \RLevelOneLevelTwoCandidatesOthersRankBest{} and
+\RLevelOneLevelTwoCandidatesOthersRankWorst. Two of the Level~1 top five, QU0431\,/\,KH0446 and QU0120\,/\,KH0123,
+are among the ordered two-block windows of Table~\ref{tab:twoblock}. That is a place to look, not a confirmation.
+
+\subsection{Group similarity in the viewer}
+The 3D viewer's default \emph{Overall} neighbour list now comes from these variables, applied to one catalog group
+against another rather than to a record against the model. For \RLevelOneExportGroups{} of
+\RLevelOneExportGroupsTotal{} groups (at least two cords, no issues), the export lists \RLevelOneExportNeighbors{}
+neighbours. Neighbours have the same size and come from a different object, and a complete group is matched only with
+complete groups. The distance is a weighted mean of tolerant order ($\pm\RLevelOneAlignTolerancePct\,\%$, weight
+\RLevelOneExportWeightOrder), the equal-neighbour pattern (\RLevelOneExportWeightPairs), roundness
+(\RLevelOneExportWeightRound), scale (\RLevelOneExportWeightScale) and relative color (\RLevelOneExportWeightColor).
+Each neighbour carries its component distances and the Level~1 score and rank of its record, so a suggested match can
+be explained. The file \texttt{dataset/processed/group-patterns.json} records the method as
+\texttt{quipu-nivel1-s2-explicable-v1}. It was generated by \texttt{src/quipu/front\_export.py} and loaded with the
+viewer server's own code before it was committed. Only that list changed. The knot, branch, shape and color lists and
+the family counts are kept from the earlier export.
+
+In the live demo, a reader opens QU0124\,/\,KH0127, picks a catalog group and inspects a suggested match in 3D. The
+comparison exposes recorded values and physical features, so the reader can check which features agree. The
+Huánuco page also shows the reference group, its suggested neighbour and their ordered values.
+
+\subsection{Limitations of Level 1}
+\label{sec:level1limits}
+\begin{itemize}
+  \item \textbf{No null for the score.} Ranks are descriptive. The permutation null within each record, run with the
+    full alignment and segmentation search, and a correction across variables are not yet computed. Statements
+    about significance apply only to the known-pair calibration, and that calibration uses
+    \RLevelOneKnownPairsPermutations{} shuffles.
+  \item \textbf{Size bias.} The block similarity rises with the number of pendants (Spearman
+    $\rho=\RLevelOneSizeRhoBlocksOneTwo$), as does the rescaled alignment ($\rho=\RLevelOneSizeRhoAlignRel$). Color
+    boundaries fall with it ($\rho=\RLevelOneSizeRhoColorBound$). An optimal segmentation of a long record almost
+    always finds proportions close to the model's, so long records such as QU0120\,/\,KH0123 gain on blocks rather
+    than on order. A null computed within the same record would remove this effect.
+  \item \textbf{Fixed weights.} The weights are a declared choice. The ranking is stable without color but not under
+    equal weights or blocks only (see \emph{Stability}).
+  \item \textbf{Code location.} The Level 1 code and its \RLevelOneTests{} tests live in the team's Level 1 workspace
+    (\texttt{src/quipu/}), not yet in this repository. Only its viewer export is committed.
+\end{itemize}

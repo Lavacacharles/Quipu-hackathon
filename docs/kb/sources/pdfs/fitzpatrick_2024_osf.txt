@@ -1,0 +1,1244 @@
+ 
+FitzPatrick, Mackinley. 2024. “New Insights on Cord Attachment and Social 
+Hierarchy in Six Khipus from the Santa Valley, Peru.” Ethnohistory 71 (4): 
+443–469. https://doi.org/10.1215/00141801-11266328.  
+ 
+New Insights on Cord Attachment and Social Hierarchy in 
+Six Khipus from the Santa Valley, Peru 
+Mackinley FitzPatrick, Harvard University 
+Abstract: This article analyzes the potential khipu-document "match" involving six Inka-style 
+khipus from Peru's Santa Valley that record data similar to a 1670 colonial census of San Pedro 
+de Corongo. Despite its potential as a breakthrough in khipu decipherment, crucial details 
+surrounding these potential "Rosetta khipus" and their associated colonial document have been 
+left out, overlooked, or confused in the literature. This article's objective is to synthesize and 
+evaluate what is known about this khipu-document "match" while also using combinatorics to 
+identify an optimal moiety alignment for the six lineage groups listed in the 1670 census. This 
+novel moiety alignment differs from the one proposed in 2018 by Medrano and Urton and is 
+supported by additional structures found in the six khipus. This discovery could lead to a broader 
+understanding of the social hierarchy of San Pedro de Corongo in 1670, as well as an expanded 
+reading of the six Santa Valley khipus. Furthermore, this study presents the first-ever 
+identification of recto and verso cord attachment knot orientations being used as a marked and 
+unmarked sign, respectively. This article's findings provide a significant contribution towards the 
+ongoing decipherment of non-numerical khipu signs. 
+ 
+Keywords: khipu (quipu), decipherment, moieties, andean social structures, combinatorics 
+ 
+1 
+
+ 
+1. INTRODUCTION 
+Khipus, or quipus, are knotted cord record-keeping devices best known for their use by 
+the Inka Empire (ca. 1400–1532 CE), with origins dating back to at least the Middle Horizon 
+(600–1000 CE; Conklin 1982). Even after the conquest of the Inka and the onset of Spanish 
+colonialism, the use of khipu technology persisted (Salomon 2013), with modern khipus’ use 
+documented in both functional and ritual contexts (Salomon 2004; Mackey 2002). 
+Spanish colonial sources report khipus being used in a multitude of ways: as letters sent 
+across the empire, collections of census data, evidence in trials, and recordings of songs and 
+histories, all of which could later be recounted by khipukamayuqs (khipu keepers or knot 
+keepers; Conklin 2002: 54). Enticed by these colonial accounts and numerous archaeological 
+specimens, western interest in khipu function and decipherment was led by scholars such as Max 
+Uhle (1897), L. Leland Locke (1912; 1923; 1927), and Erland Nordenskiöld (1925). It is Locke 
+(1912) who is often credited with one of the most impactful advancements, demonstrating the 
+expression of a knotted base-10 number system found on most Inka-style khipus, something only 
+alluded to in general terms by Spanish chroniclers like El Inca Garcilaso de la Vega ([1609] 
+2006: 45). Drawing on this basic understanding of numerical khipu signs, other western scholars 
+began to illuminate an abundance of complex mathematical properties exhibited by knots tied on 
+many Inka-style khipus (Ascher and Ascher [1981] 1997; Medrano and Khosla 2023). 
+More recently, however, researchers have increasingly pursued the decipherment of 
+non-numerical signs in Inka-style khipus (e.g. Clindaniel 2019; Hyland 2016), with one recent 
+highlight being the potential discovery of a khipu-document “match”: six Inka-style khipus that 
+record data similar to a 1670 colonial census document from the Santa Valley, Peru (Urton 2011; 
+2017; Medrano and Urton 2018). Despite heralding a potential breakthrough in khipu 
+2 
+
+ 
+decipherment, some details surrounding these potential "Rosetta khipus" and their associated 
+colonial document have either been excluded, ignored, or confused in the literature. Table 1 
+provides a reference for these six khipus using the naming conventions of the Open Khipu 
+Repository (OKR Team 2022). 
+The aim of this article is to synthesize and evaluate what is known about this potential 
+khipu-document “match” and to demonstrate how khipu decipherment can enrich our 
+understanding of historical sources. Using combinatorics, this article identifies an optimal moiety 
+alignment for the six pachacas, or lineage groups, listed in the 1670 colonial census—a method 
+that offers a generalizable strategy for ethnohistorians working with other multilevel data sets. 
+This moiety alignment differs from the one proposed by Medrano and Urton (2018) and is 
+supported by multiple additional structures found in the six khipus. Significantly, the discovery 
+of this new moiety alignment may afford an expanded reading of the six Santa Valley khipus and 
+enables the possible decipherment of several novel pieces of information: 1) the precise social 
+hierarchy of the six pachacas of 1670 of San Pedro de Corongo and 2) the first identification of 
+the verso attachment knot being used as an unmarked sign (to represent upper moiety affiliation) 
+and the recto attachment knot being used as a marked sign (to represent lower moiety affiliation). 
+Open Khipu Repository 
+(OKR Team 2022) 
+Urton (2017);  
+Medrano and Urton (2018) 
+Radicati di Primeglio (1964) 
+KH0323 
+UR087 
+N.° 6 
+KH0324 
+UR088 
+N.° 1 
+KH0325 
+UR089 
+N.° 5 
+KH0326 
+UR090 
+N.° 3 
+KH0327 
+UR091 
+N.° 2 
+KH0328 
+UR092 
+N.° 4 
+Table 1. Santa Valley khipu name translation table 
+ 
+3 
+
+ 
+2. A BRIEF HISTORY OF THE STUDY OF THE SANTA VALLEY KHIPUS 
+2.1. The Santa Valley Khipu Archive 
+The six Santa Valley khipus were all apparently “found in the same tomb, somewhere in 
+the Santa Valley” and were first studied by Carlos Radicati di Primeglio (1951; 1964) who 
+acquired them “from an unknown person” (Radicati di Primeglio 2006: 158).1 These khipus’ 
+shared context has led some to collectively call them the “Santa Valley khipus” and label them a 
+khipu “archive” (Radicati di Primeglio 2006; Urton 2011), an idea which has recently been 
+supported by radiocarbon dating (Ghezzi et al. 2023). Here, an archive refers to a collection of 
+khipus related in space, time, and the data they encode. 
+Radicati was the first to recognize the six khipus as an archive, noting a similar cord 
+structure and color pattern among them. He observed that each khipu presents “a constant series 
+of six strings,” which form visually distinctive groups of identically colored cords (Radicati di 
+Primeglio 2006: 158).2 These “six-cord groups” (Urton 2017: 221) are each composed of six 
+adjacent pendant cords which share the same color scheme (fig. 1). This type of pendant cord 
+color patterning is known as banding or color-banding (Salomon 2004: 167). In total, the six 
+Santa Valley khipus are composed of 804 pendant cords, which can be divided into 133 six-cord 
+groups like so: KH0323 has 48 six-cord groups, KH0324 has 9, KH0325 has 34, KH0326 has 17, 
+KH0327 has 15, and KH0328 has 10.3 It is both the presumed shared context and structural 
+similarity of the Santa Valley khipus which have led scholars to study them as a collective. 
+4 
+
+ 
+Figure 1. An example of six-cord groups. 
+ 
+2.2. A Hypothesized Match 
+Though Carrie J. Brezine and Gary Urton studied the six Santa Valley khipus in 2005, it 
+was not until six years later that similarities between the six khipus and a 1670 Spanish colonial 
+revisita were formally noted (Urton 2011).4 The document, transcribed and published by 
+Zevallos Quiñones (1991), pertains to a group of “Yndios Requayes” (Recuay Indians) who were 
+resettled to the town of San Pedro de Corongo in the Santa Valley, Peru (Urton 2017: 218). The 
+document states that each of the local 132 tributaries were required to pay 2 pesos, 7 reales and 3 
+quartillos. However, it is stated repeatedly that a total of 367 pesos, one-quarter real and one 
+quartillo is the total amount of tribute owed by the group as a whole.5 After discussing the tribute 
+owed, the revisita includes a padrón (registry/census) which lists the names of 130 of the local 
+tributaries (two of the 132 tributaries are said to have been absent), with each name sorted into 
+5 
+
+ 
+one of six distinct pachacas (Zevallos Quiñones 1991: 64).6 The term pachaca (one hundred) is 
+likely used here to designate groupings at the level of the ayllu, which was “the essential 
+socioeconomic unit of central Andean life [. . .] a corporate kin group that was often internally 
+ranked” (D’Altroy 2015: 101). At this time the terms ayllu and pachaca were known to have 
+been used interchangeably in the region (Zevallos Quiñones 1991: 11). Perhaps most 
+importantly, the revisita states that, after the tribute owed had been announced to the local 
+people, all of the information should be put into khipu(s) (“lo ponga por quipo”; Zevallos 
+Quiñones 1991: 64).  
+Using these three key pieces of information—the total amount of tribute owed, the list of 
+named tributaries, and the mention of khipu(s) recording this information—Urton (2017: 
+217–239) suggests that the six Santa Valley khipus may be the ones referenced by the 1670 
+revisita, with each khipu recording the tribute of a pachaca. Urton (2017: 220–221) initially 
+proposed two key arguments to support this hypothesis: 1) the organization of the Santa Valley 
+khipus into 133 six-cord groups is nearly equivalent to the number of tributaries (132) discussed 
+in the 1670 revisita, and 2) when the knot values of the first pendant cord from each of the 133 
+six-cord groups are added together, their total closely matches the total tribute owed (367 pesos) 
+mentioned in the revisita. Although the number of six-cord groups (133) and tributaries (132) do 
+not match exactly,7 Urton (2017: 222) contends that “we have already seen a near identical 
+discrepancy between the number of tributaries listed in the San Pedro de Corongo padrón [. . .] 
+and the number claimed in the text of the document.” He later calls these small discrepancies 
+“on-the-ground ‘noise’” which he believes was common among both Inka and colonial records 
+alike (Urton 2017: 222). From here, Urton (2017) suggests that each six-cord group on the Santa 
+Valley khipus may represent one of the tributaries recorded on the 1670 padrón, and that within 
+6 
+
+ 
+each six-cord group, the first pendant cord recorded the amount of tribute paid by that 
+individual.8 
+The link between six-cord groups and individuals is also supported by the work of Sabine 
+Hyland (2016), who observed this phenomenon among Inka-style khipus used in Santiago de 
+Anchucaya, Peru, to record labor obligations up until the 1940s. In addition, Jon Clindaniel 
+(2019) has demonstrated a strong corpus-wide correlation between color-banding and 
+individual-level data for Inka-style khipus. 
+2.3. Radiocarbon Dates for the Santa Valley Khipus 
+Importantly, this apparent khipu-document match coincides with several sets of 
+radiocarbon dates taken from the six khipus, which suggest that they may pre-date the 1670 
+revisita (Cherkinsky and Urton 2014; Ghezzi et al. 2023; Google Arts & Culture n.d.). As a 
+result, Hyland (2020b: 239) has asserted that the Santa khipus “were made significantly earlier 
+than the tribute document and thus do not correspond to the aillu [sic] information in the colonial 
+manuscript.” However, it is unclear if she is referring to the dates reported by Cherkinsky and 
+Urton (2014) or to the two more recent Santa Valley khipu samples, radiocarbon dated for a 2020 
+khipu exhibition at the Museo de Arte de Lima (MALI). In either case, the MALI dates, publicly 
+reported as calibrated dates in a brief feature from Google Arts & Culture (n.d.), yield 
+comparable date ranges to the previous samples. . 
+Significantly, Cherkinsky and Urton (2014: 35) qualify their dates, stating that “the 
+imprecision of the calibrations” does not allow for “definite conclusions.” More recent Bayesian 
+modeling, however, appears to corroborate the idea that the six khipus were likely made at least 
+several decades before the 1670 colonial document (Ghezzi et al. 2023). Still, research on the 
+accuracy of Andean radiocarbon dates continues; for the time being, the Santa Valley khipu 
+7 
+
+ 
+dates, while internally consistent, are anything but conclusive (Contreras 2022; Hogg et al. 2020: 
+775).  
+Rather than jettisoning the Santa Valley khipus from discussions of the 1670 revisita, 
+taking the earlier radiocarbon dates at face value could instead indicate a pattern of khipu re-use. 
+Alternatively, Ghezzi et al. (2023) have also suggested that the six Santa Valley khipus may 
+record an earlier iteration of tributary collection from the people of San Pedro de Corongo. This 
+hypothesis could also help to explain any small discrepancies between the 1670 document and 
+the set of six khipus. 
+Some physical features support these hypotheses. Take, for instance, the presence of 
+unknotted cords, or “ghost knots” as Salomon (2004: 169) has referred to them, which are found 
+on at least two of the Santa Valley khipus, KH0327 and KH0323 (Radicati di Primeglio 2006: 
+167). If color-banded khipus represent individual-level data (Hyland 2020b: 241), one would 
+expect these khipus to have the most dynamic uselives. Consequently, Medrano and Khosla 
+(2023: 10) argue that untied knots may be used as a proxy for these low-level “working” khipus, 
+and again, this pattern is known ethnographically from early twentieth-century khipu practices in 
+Anchucaya, Peru, where each year “the knots on the khipus were untied so that the khipus could 
+be re-used” (emphasis added; Hyland 2016: 14). Moreover, unknotted cords on color-banded 
+khipus are not exclusive to the Santa Valley khipus. At least two other banded khipus, 
+PC.WBC.2016.07 at the Dumbarton Oaks Museum and KH0597 at the Dallas Museum of Art, 
+exhibit clear signs of unknotting (Murro 2019; khipu B366/T41299.30, Dallas Museum of Art, 
+Texas). Additionally, Ghezzi et al. (2023) note that Radicati (2006: 160-161) described 
+encountering many unattached pre-made pendant cords as he laid out the six khipus for the very 
+first time. Ghezzi et al. (2023) propose that these pre-made cords suggest a more dynamic life 
+8 
+
+ 
+cycle for the six khipus, in which they were actively being updated, likely with the most recent 
+tribute information. Thus, the unknotted cords on the Santa Valley khipus, in tandem with the 
+many unattached pre-made pendant cords encountered by Radicati, suggests that these khipus 
+were used for an extended period of time before finally being encoded with information 
+strikingly similar to that described in the 1670 colonial document. 
+ 
+2.4. Moiety Affiliation and Pendant Cord Attachment 
+Building upon an identified relationship between knot direction and moiety affiliation in 
+a colonial khipu board (see Hyland, Ware, and Clark 2014), Medrano and Urton (2018) postulate 
+that pendant cord attachment knots on the Santa Valley khipus may indicate the moiety affiliation 
+(hanan or hurin) of each tributary discussed in the 1670 revisita. This kind of “complementary 
+opposition” has long been an integral part of the Andean worldview, evident as far back as the 
+Early Horizon (900 BCE–200 BCE), if not earlier (Burger and Salazar-Burger 1993). 
+Moiety-based social organization was particularly prevalent during the reign of the Inka 
+(Pärssinen 1992; Zuidema 1964), continuing through the colonial era (Hyland, Ware, and Clark 
+2014; Wernke 2013), and, in some places, persists even to this day (Salomon 2004). The two 
+halves–usually 
+referred 
+to 
+as 
+hanan 
+(upper, 
+superior/primary) 
+and hurin (lower, 
+inferior/secondary)–are often composed of local ayllus (or in this case pachacas). Generally, half 
+of the ayllus belong to hanan and half to hurin. Additionally, ayllus are often ranked within each 
+moiety, adding a secondary level of hierarchy (Pärssinen 1992; Urton 1993; Zuidema 1964; 
+Wernke 2013). This multilevel hierarchy “constituted an order of priority and prestige” among 
+ayllus which is “played out in local social, political, and ritual relations and practices” (Urton 
+2017: 39). 
+9 
+
+ 
+The two orientations of a typical pendant cord attachment knot, labeled as either “recto” 
+or “verso,” make it perfectly suited for recording binary information such as moiety affiliation 
+(fig. 2).9 Note that to consistently label attachment knots as recto or verso, the direction of a 
+khipu's orientation and study is crucial. Helpfully, a standard method for recording khipus has 
+been developed, starting from the knotted, tasseled, or doubled end of the primary cord and 
+moving towards the “dangle” or tail end of the primary cord (Conklin 2002: 68). 
+Figure 2. Recto (left top and bottom) and verso (right top and bottom) pendant cord attachment 
+knot orientations. The top example shows a “loosened” version of the knots, whereas the lower 
+example depicts the attachment knots tightened against the primary cord. 
+ 
+Taking the first pendant cord in each six-cord group on the Santa Valley khipus as the 
+“identifier” cord for that group (fig. 3), Medrano and Urton (2018) found a total of 63 recto 
+groups and 70 verso groups. Medrano and Urton (2018) then separated the six pachacas from the 
+10 
+
+ 
+1670 revisita–named Namus, Corongo, Cuyuchin, Cusca, Guauyan, and Ucore–into proposed 
+moieties. Based on the padrón, each pachaca contained a number of tributaries–Namus (18 
+tributaries), Corongo (23), Cuyuchin (9), Cusca (7), Guauyan (41), Ucore (32)–that Medrano and 
+Urton (2018) argued, when totalled with two other pachacas placed within the same proposed 
+moiety, should come close to the number of recto and verso groups observed on the six Santa 
+Valley khipus. From there, Medrano and Urton (2018) posit that the 70 verso groups are linked to 
+the Corongo, Guauyan, and Cusca pachacas, whose named tributaries in the padrón total to 71, 
+and that the 63 recto groups are linked to the Namus, Cuyuchin, and Ucore pachacas, whose 
+named tributaries in the padrón total to 59 (Table 2). Importantly, Medrano and Urton (2018) 
+relax Urton’s (2011, 2017) original hypothesis of a one-to-one correspondence between each of 
+the six khipus and the six pachacas. Instead, they argue that tributaries may have been divided 
+among khipus based on other means, such as total tribute contribution, and thus they assess their 
+proposed moiety affiliations using combined cord attachment data from all six khipus (Medrano 
+and Urton 2018: 13). 
+11 
+
+ 
+Figure 3. An example of “identifier” cords for different six-cord groups. 
+ 
+The six-cord groups on each of the Santa Valley khipus are attached exclusively as either 
+recto or verso for that khipu, with one exception: KH0326 begins with 59 verso attachments 
+before switching to a mix of recto and verso attachments after a space between pendants on its 
+primary cord. Another peculiarity of KH0326 is its tenth six-cord group, which actually includes 
+ten contiguous brown cords, appearing to temporally break from the standard six-cord banding 
+pattern. Medrano and Urton (2018) set aside the last four brown cords, taking the first six brown 
+cords as its own six-cord group, and reading the group’s “identifier” cord as verso. According to 
+them, this approach best adheres to the numerical patterns observed in KH0326 and the other 
+five Santa Valley khipus. It also avoids splitting the ten cords into two groups and repeating 
+colors across consecutive cord groups, which is also inconsistent with the color banding pattern 
+seen in KH0326 and the other five khipus. Therefore, following Medrano and Urton (2018), the 
+12 
+
+ 
+“identifier” cords for KH0326 can be read as (R=Recto and V=Verso): V, V, V, V, V, V, V, V, V, 
+V, R, R, R, V, V, R, R. 
+ 
+Pachaca 
+Tributaries 
+Pachaca 
+Tributaries 
+Cuyuchin 
+9 
+Cusca 
+7 
+Namus 
+18 
+Corongo 
+23 
+Ucore 
+32 
+Guauyan 
+41 
+Total Tributaries 
+59 
+Total Tributaries 
+71 
+Recto Cords 
+63 
+Verso Cords 
+70 
+Table 2. Medrano and Urton’s (2018) proposed moiety alignment 
+ 
+3. RE-EXAMINING MOIETY AFFILIATION 
+While Medrano and Urton’s (2018) moiety alignment yields groupings of tributaries 
+similarly sized to that of the observed recto and verso groups on the six Santa Valley khipus, it 
+still results in an absolute difference of five from the observed values.10 Of course, some 
+difference is expected, with only 130 names listed on the padrón and 133 six-cord groups on the 
+six khipus. While Medrano and Urton (2018: 9) argue that their moiety alignment is statistically 
+significant, this article contends that a better suited moiety alignment may be derived. However, 
+like Medrano and Urton (2018), this article does not seek to draw one-to-one correspondences 
+between any of the six khipus and the six pachacas. 
+ 
+3.1. Finding an Ideal Moiety Alignment with Combinatorics 
+ 
+Rather than employing a “guess and check” method, combinatorics can be used to 
+generate every possible moiety combination. Since the six pachacas need to be grouped into two 
+separate moieties (i.e. two groups of three), the total number of ways to do so is equivalent to the 
+number of unique (unordered) ways to combine three of the six pachacas. In other words, the 
+13 
+
+ 
+total number of ways to combine three of six pachacas is 
+, or “6 choose 3”, which yields 20 
+6
+3
+possible combinations (Table 3).11 For each potential moiety combination, one can compute the 
+absolute difference (or error) from the observed recto/verso count and the probability p of 
+observing the produced correlation, that is, if the attachment knots of the “identifier” cords for 
+the 133 six-cord groups were randomly attached as either recto or verso. 
+ 
+Pachacas in "Verso" Moiety 
+Total 
+Named 
+Tributaries 
+Pachacas in "Recto" Moiety 
+Total 
+Named 
+Tributaries 
+Error 
+p-value 
+Namus 
+Cuyuchin Guauyan 
+68 
+Corongo 
+Cusca 
+Ucore 
+62 
+3 
+0.02985 
+Namus 
+Cusca 
+Guauyan 
+66 
+Corongo Cuyuchin 
+Ucore 
+64 
+5 
+0.04478 
+Corongo 
+Cusca 
+Guauyan 
+71 
+Namus 
+Cuyuchin 
+Ucore 
+59 
+ 5* 
+0.04478 
+Namus 
+Corongo 
+Ucore 
+73 
+Cuyuchin 
+Cusca 
+Guauyan 
+57 
+9 
+0.07463 
+Corongo Cuyuchin 
+Ucore 
+64 
+Namus 
+Cusca 
+Guauyan 
+66 
+9 
+0.07463 
+Corongo Cuyuchin Guauyan 
+73 
+Namus 
+Cusca 
+Ucore 
+57 
+9 
+0.07463 
+Corongo 
+Cusca 
+Ucore 
+62 
+Namus 
+Cuyuchin 
+Guauyan 
+68 
+13 
+0.10448 
+Namus 
+Cuyuchin 
+Ucore 
+59 
+Corongo 
+Cusca 
+Guauyan 
+71 
+19 
+0.14925 
+Namus 
+Cusca 
+Ucore 
+57 
+Corongo Cuyuchin 
+Guauyan 
+73 
+23 
+0.1791 
+Cuyuchin 
+Cusca 
+Guauyan 
+57 
+Namus 
+Corongo 
+Ucore 
+73 
+23 
+0.1791 
+Cusca 
+Guauyan 
+Ucore 
+80 
+Namus 
+Corongo 
+Cuyuchin 
+50 
+23 
+0.1791 
+Namus 
+Corongo 
+Guauyan 
+82 
+Cuyuchin 
+Cusca 
+Ucore 
+48 
+27 
+0.20896 
+Cuyuchin Guauyan 
+Ucore 
+82 
+Namus 
+Corongo 
+Cusca 
+48 
+27 
+0.20896 
+Namus 
+Corongo Cuyuchin 
+50 
+Cusca 
+Guauyan 
+Ucore 
+80 
+37 
+0.28358 
+Namus 
+Corongo 
+Cusca 
+48 
+Cuyuchin Guauyan 
+Ucore 
+82 
+41 
+0.31343 
+Cuyuchin 
+Cusca 
+Ucore 
+48 
+Namus 
+Corongo 
+Guauyan 
+82 
+41 
+0.31343 
+Namus 
+Guauyan 
+Ucore 
+91 
+Corongo Cuyuchin 
+Cusca 
+39 
+45 
+0.34328 
+Corongo 
+Guauyan 
+Ucore 
+96 
+Namus 
+Cuyuchin 
+Cusca 
+34 
+55 
+0.41791 
+Corongo Cuyuchin 
+Cusca 
+39 
+Namus 
+Guauyan 
+Ucore 
+91 
+59 
+0.44776 
+Namus 
+Cuyuchin 
+Cusca 
+34 
+Corongo 
+Guauyan 
+Ucore 
+96 
+69 
+0.52239 
+Table 3. Every possible moiety alignment for the 6 pachacas of San Pedro de Corongo ordered 
+by p-value. *Medrano and Urton’s (2018) proposed moiety alignment 
+ 
+14 
+
+ 
+After computing every possible combination, it is clear that there are three moiety 
+alignments, including that proposed by Medrano and Urton (2018), which yield apparently 
+statistically significant results (p < 0.05). One of these alignments produces the same p-value 
+(0.04478) as that given by Medrano and Urton’s (2018) alignment. The third, however, yields a 
+p-value of 0.02985, indicating a less than three percent probability of the observed correlation 
+occurring by chance alone. Although all three potential moiety alignments may be statistically 
+significant, it is this last, novel alignment that yields the smallest possible absolute difference 
+when compared to the actual recto/verso count. 
+Applying this new moiety alignment yields a “verso” moiety of Namus, Cuyuchin, and 
+Guauyan and a “recto” moiety of Corongo, Cusca, and Ucore (Table 4), and has several 
+important implications. First, the newly proposed moiety alignment yields an absolute difference 
+of three from the observed recto/verso attachments, making it the closest possible alignment for 
+the known data.12 Second, the new alignment may reveal familiar bipartite/tripartite Andean 
+hierarchies within the pachacas listed on the 1670 revisita. Third, with this new moiety 
+alignment, not only is one able to speculate which pachacas belong to the same moiety, as 
+Medrano and Urton (2018) did, but one could even posit to which moiety in particular, either 
+hanan (upper) or hurin (lower), each pachaca belonged to. In doing so, this paper proposes a 
+decipherment for which attachment type (verso/recto) was used to signify each moiety 
+(hanan/hurin) in the case of the six Santa Valley khipus. Finally, by joining all three 
+observations, it may be possible to reconstruct a secondary layer of social hierarchy, the internal 
+ranking for the six pachacas of 1670 San Pedro de Corongo. 
+This approach may seem, at first glance, to condense Andean communities into 
+measurable mathematical units. However, this article’s aim is to formulate hypotheses about the 
+15 
+
+ 
+social organization of these communities by drawing from the already simplified representations 
+found in the historical records of both Andean and Spanish administrators. Therefore such 
+mathematical and combinatorial methods are useful, not because they simplify, but rather 
+because they may help dimensionalize flattened colonial portrayals of Andean communities. 
+ 
+Pachaca 
+Tributaries 
+Pachaca 
+Tributaries 
+Namus 
+18 
+Corongo 
+23 
+Cuyuchin 
+9 
+Cusca 
+7 
+Guauyan 
+41 
+Ucore 
+32 
+Total Tributaries 
+68 
+Total Tributaries 
+62 
+Verso Cords 
+70 
+Recto Cords 
+63 
+Table 4. Newly proposed pachaca alignments 
+ 
+3.2. An Ideal Alignment 
+The newly proposed moiety alignment minimizes the difference between the number of 
+names on the revisita (130) and the number of six-cord groups on the six Santa Valley khipus 
+(133) to just three. Importantly, this small discrepancy may be resolved in a similar manner to 
+that employed by Medrano and Urton (2018) when trying to address their alignment’s absolute 
+error of 5. 
+First, if we hypothesize for the newly derived moiety alignment that both of the “absent” 
+tributaries discussed in the revisita may have belonged to the “verso” moiety, then the number of 
+tributaries linked to verso cord groups in the new alignment can be bumped up from 68 to 70 
+individuals. Second, note that the six khipus contain 133 six-cord groups, whereas the revisita 
+only discusses 132 tributaries. Therefore, there is no way to ever discern “to which khipu the 
+extra six-cord group would have pertained” (Medrano and Urton 2018: 9). By subtracting the 
+“extra” recto six-cord group from the total recto cord group count, the result is 62 tributaries 
+16 
+
+ 
+linked to 62 recto cord groups. In other words, the counts given by the newly derived moiety 
+alignment now match exactly, creating an ideal alignment with 70 tributaries linked to 70 verso 
+cord groups and 62 tributaries linked to 62 recto cord groups. 
+ 
+3.3. A Familiar Bipartite and Tripartite Hierarchy 
+Aside from minimizing alignment error, the newly proposed moiety alignment may also 
+reveal a bipartite/tripartite social structure among the six pachacas. Taking the order by which 
+the 1670 revisita lists the six pachacas, one can assign a positional number to each, like so: (1) 
+Namus, (2) Corongo, (3) Cuyuchin, (4) Cusca, (5) Guauyan, and (6) Ucore. Using the pachacas’ 
+assigned positional numbers as placeholders, the new alignment yields a “verso” moiety of {1, 3, 
+5} and a “recto” moiety of {2, 4, 6}. Notice that the two sets created–{1, 3, 5} and {2, 4, 6}–are 
+composed of either all odd or all even positional numbers. Therefore, the new moiety alignment 
+places every other pachaca–as listed on the padrón–into the opposite moiety of the pachaca 
+listed before and after it. The listing of moiety affiliation creates a balanced pairing effect, or 
+duality, between the two moieties, with each pachaca from the “verso” moiety always followed 
+by a reciprocal pachaca from the “recto” moiety. The paired pachacas also appear to contain 
+similar numbers of tributaries. For example, Namus (a “verso” pachaca) has 18 tributaries and 
+Corongo (the “recto” pachaca following Namus in the padrón) has 23 tributaries. Similarly, the 
+two largest pachacas, Guauyan (41) and Ucore (32), and the two smallest pachacas, Cuyuchin 
+(9) and Cusca (7), appear paired together. Therefore, aside from the bipartite moiety level 
+division between pachacas, a secondary tripartite social structure is formed, made up of three 
+distinct pairs of pachacas, with each pair first containing a “verso” pachaca followed by a 
+“recto” pachaca (Table 5). 
+17 
+
+ 
+How the pachacas were paired and ranked may have been influenced by their geographic 
+placement before the establishment of San Pedro de Corongo, and the many other reducciones 
+mandated by Francisco de Toledo in the 1570s. Notably, in 1543, Cristobal Ponce de Leon 
+visited several neighboring villages in this region (Cook 1977), some of which had names 
+resembling five of the pachacas mentioned in the 1670 revisita. Interestingly, the sequence in 
+which Cristobal Ponce de Leon visited these similarly named villages loosely corresponds to a 
+reverse ordering of the pachacas as listed in the 1670 revisita, like so: Urcos, Guauya, Cuzca, 
+Llamuz, and Corongo (Cook 1977: 30).. 
+ 
+Pair 
+Number 
+“Verso” Moiety 
+“Recto” Moiety 
+I 
+Namus (18) 
+Corongo (23) 
+II 
+Cuyuchin (9) 
+Cusca (7) 
+III 
+Guauyan (41) 
+Ucore (32) 
+Table 5. Potential bipartite/tripartite division of the six pachacas of 1670 San Pedro de Corongo 
+into two moieties and three reciprocal pairs 
+ 
+Similar bipartite/tripartite models found in Quechua linguistics suggest that this pachacha 
+organization aligns well with other Andean cultural practices. Take the number six (suqta) for 
+instance. Aside from suqta, the number six may also be referenced as kinsa kinsa (three [plus] 
+three) or iskay kinsa (two [times] three; Urton and Llanos 1997: 228). The separation of the six 
+pachacas into two sets of three, via “verso” and “recto” moiety affiliations, echos the bipartite 
+notion of kinsa kinsa (three plus three), whereas the pairing of reciprocal “verso” and “recto” 
+pachacas parallels the tripartite notion of iskay kinsa (two times three). 
+18 
+
+ 
+Additionally, social and political bipartite/tripartite organizations were common under 
+Inka rule (Pärssinen 1992). In fact, the pachaca divisions theorized above are reminiscent of Inka 
+social structures illustrated by Zuidema (1964), who noted several nested bipartite/tripartite 
+divisions in his outline of the ceque system. He argued that the city of Cuzco was divided into 
+hanan and hurin halves, with each half being made of two other ranked halves. These inner 
+halves, or quarters, were then further divided into three ranked parts labeled Collana, Payan, 
+Cayao. For Zuidema (1964: 42), this tripartite division corresponded to a social hierarchy, with 
+Collana on the top, Payan in the middle, and Cayao at the bottom. Of course, one should be 
+wary of applying the social landscape of the Inka Capital to San Pedro de Corongo over 100 
+years later. However, Wernke (2013: 226) notes that in some regions, like the Colca Valley, “the 
+reducciones and post-Toledan political and economic administration were clearly based on 
+preceding Inka-era networks of ayllu affiliation and authority.” Thus, it could be argued that the 
+three pairs of pachacas derived from the newly proposed moiety alignment closely mirror a 
+Collana, Payan, Cayao system, with the first pair of pachacas listed on the 1670 padrón 
+corresponding to the idea of Collana, the second pair to Payan, and the third pair to Cayao. 
+Yet, what incentive would a Spanish scribe have to record the six pachacas in this 
+particularly Andean order? It may be that the ordering of the six pachacas on the padrón was 
+relayed to the Spanish scribe by an Indigenous informant (or multiple). This could explain why 
+the padrón only lists 130 names, yet the scribe was apparently aware that two additional 
+tributaries were absent from the count. An Indigenous informant would also increase the 
+likelihood that the ordering of both the pachacas and names within those pachacas on the 
+padrón held hierarchical significance, with higher ranking tributaries being listed first. 
+19 
+
+ 
+If this were the case, one may expect someone like Po ticlla condor, the first individual 
+listed on the padrón, to have held a position of power. Perhaps Po ticlla condor was the local 
+cacique principal, or head of the most powerful lineage in the area, in this case the pachaca 
+Namus. A position such as this would have certainly given Po ticlla condor the authority to 
+recount the ordering of the six pachacas to the author of the 1670 revisita. 
+Importantly, scribal marks found on the original colonial document, not appearing in 
+Quiñones’ (1991) transcription, hint at a variation of this interpretation.13 A note written just 
+before Po ticlla condor’s name on the padrón reads “muerto” (dead), indicating his passing 
+(Adan Ramirez-Figueroa, pers. comm., February 25, 2022). Po ticlla condor is also the only 
+individual whose name is followed by a cross, yet another indicator of his passing. So why then, 
+would Po ticlla condor be listed as a tributary on the padrón if he was no longer alive? If Po ticlla 
+condor had passed away around the time of the revisita, perhaps it was Lorenso tapia, listed 
+second on the padrón, who was tasked with recounting the order of pachacas to the scribe. 
+Lorenso tapia may have had Po ticlla condor added to the padrón out of respect, or maybe the 
+local people were still responsible for Po ticlla condor’s tribute. Either way, the implication is 
+still that Po ticlla condor held a position of power. 
+ 
+3.4. Theorizing the Hierarchical Relationships of the Pachacas and Recto/Verso Attachments 
+With a potential bipartite/tripartite social structure derived for the six pachacas, it may 
+now be possible to theorize which moiety in particular–either hanan or hurin–each pachaca 
+belongs, as well as which khipu pendant cord attachment type–either verso or recto–was used to 
+signify each moiety group. To help interpret this relationship it will be useful to review the 
+concept of markedness, as developed by Nikolai Trubetzkoy and Roman Jakobson in the 1930s 
+20 
+
+ 
+(Andersen 1989). Markedness refers to “the relation between linked pairs or dyadic sets of 
+phonological or grammatical elements, or word meanings, that are in a relationship of 
+asymmetrical (hierarchical) binary opposition to each other” (Urton 2003: 144). In other words, 
+an unmarked group often serves as a more general, default category, whereas a marked group 
+identifies an oppositionaly related, secondary category. For example, in the word pair of "day" 
+(unmarked) and "night” (marked), the word “day” may refer to when it is light or a full 24-hour 
+period, whereas the word “night” only refers to when it is dark (Clindaniel 2019: 13–14).  
+Previous khipu scholars have made use of markedness theory, identifying instances of 
+other marked/unmarked binary signs within Inka-style khipus (e.g. Urton 2003; Hyland 2014; 
+Clindaniel 2019). Clindaniel (2019: 34) notes that post-conquest Inka-style khipus made use of 
+“S- and Z-knots, S- and Z-plied cords, Recto and Verso cord attachments, as well as color 
+seriation and color banding in binary opposition to one another as unmarked/marked pairs.” Yet, 
+of the four binary signs highlighted by Clindaniel (2019), scholars have only successfully 
+disentangled examples of hierarchical relationships for three (see Hyland, Ware, and Clark 2014; 
+Hyland 2014; Clindaniel 2019; Hyland 2016), leaving recto and verso pendant cord attachments 
+without an instance of hierarchical decipherment. As Clindaniel (2019: 15) points out, by using 
+the moiety alignment derived by Medrano and Urton (2018), “it is not known which attachment 
+type would have been considered marked and which unmarked on the basis of these proposed 
+groupings alone.” Yet, herein lies the potential of the newly proposed moiety alignment, for one 
+can theorize which attachment type (recto/verso) was considered marked–and which was 
+considered unmarked–for the people of 1670 San Pedro de Corongo.  
+To propose a hierarchical decipherment for pendant cord attachment types, it is important 
+to highlight two major facets of unmarked/marked pairings: completion and asymmetry. 
+21 
+
+ 
+Completion, for example, can be seen when discussing finger positions among certain Quechua 
+groups. Each finger is paired with another so that “the odd number fingers ‘one’ and ‘three’ are 
+accompanied, or made complete by the following even numbered fingers ‘two’ and ‘four’ (the 
+little finger is termed ‘youngest finger’)” (Urton and Llanos 1997: 61–63). Within each finger 
+pair, it is sometimes only the odd numbered fingers (i.e. thumb, middle, and little fingers) which 
+are named directly, with the even fingers (i.e. index and ring fingers) simply being labeled as 
+“following, or accompanying finger” (Urton and Llanos 1997: 75). In this way, the odd 
+numbered fingers are unmarked (primary) while the even number fingers are marked 
+(secondary), being defined by their relationship with the odd finger to which they are paired. The 
+odd/even pairing of the pachacas on the padrón may communicate a similar notion of 
+completion. Much like an odd numbered finger is “made complete” by the following even 
+numbered finger, perhaps so too is each “verso” pachaca “made complete” by its following 
+“recto” pachaca. 
+ 
+For asymmetry, take the example of the Quechua word khallu (unmarked), meaning “one 
+alone.” Mannheim (1986: 60) has noted that in Quechua, marked words are often “semantically 
+more complex” than their unmarked counterparts. By simply adding the suffix “-ntin,” khallu can 
+be transformed into its marked form khalluntin, meaning “the one together with its mate/pair.” 
+Note that “the ‘mate’ is possessed by the primary character. That is, in the khallu/khalluntin 
+formulation, the ‘two’ (or ‘second’) is possessed by the ‘one’ (or ‘first’) in the formation and 
+meaning of the pair” (Urton and Llanos 1997:65; emphasis in original). Thus, while this 
+relationship also highlights the importance of pairs, with the need for the “one alone” to find “its 
+mate/pair”, it carries a sense of assumed “possession” or asymmetry within said pair. 
+22 
+
+ 
+Drawing from these relationships of marked/unmarked linguistic pairs in the Quechua 
+language, one may posit that each pachaca pairing follows a similar structure: the pachacha 
+listed first could serve as the primary (unmarked) pachaca, whereas, the pachaca listed second 
+could serve as the secondary (marked) pachaca, (i.e. the first pachaca’s “mate”). Since the 
+pachaca listed first within each of the three pachaca pairings has been assigned to the “verso” 
+moiety, it would follow that these “verso” pachacas are the primary, or unmarked group, while 
+the “recto” pachacas which follow them serve as the secondary, or marked group. In this way, 
+similar to the khallu/khalluntin example, the “verso” pachaca may be thought of as dominant 
+over, or as “possessing,” the “recto” pachaca. 
+It seems, then, that the six Santa Valley khipus use verso attachments to denote the 
+principal, unmarked category, while recto attachments are used to denote the secondary, marked 
+category. Therefore, this article proposes that, at least for the six Santa Valley khipus, a verso 
+cord attachment for the “identifier” cord of a six-cord group may have signified that an 
+individual referenced by it belonged to the hanan (or “upper,” unmarked) moiety, while a recto 
+cord attachment for the “identifier” cord of a six-cord group may have implied an individual’s 
+membership to the hurin (or “lower,” marked) moiety. In other words, this article proposes the 
+following relationships: 
+Verso = Unmarked = Hanan = Upper Moiety = Primary 
+Recto = Marked = Hurin = Lower Moiety = Secondary 
+With this possible decipherment of recto and verso attachments for the six Santa Valley 
+khipus, coupled with the potential pachaca pairs, it is possible to postulate the precise 
+hierarchical social ordering of the six pachacas of the 1670 San Pedro de Corongo. It would 
+seem that the six pachacas are listed on the padrón in social rank order, both by moiety as well 
+23 
+
+ 
+as within said moieties. In other words, the pachacas are listed alternating: hanan, hurin, hanan, 
+hurin, hanan, hurin, but even more so, that they are listed hierarchically as: upper hanan, upper 
+hurin, middle hanan, middle hurin, bottom hanan, bottom hurin (Table 6). It is worth reiterating 
+that within this proposed hierarchy, each pachaca is paired with a reciprocal pachaca from the 
+opposite moiety of similar size. Thus, not only can the six pachacas of San Pedro de Corongo 
+potentially be sorted into separate moieties, as shown by Medrano and Urton (2018), but it is also 
+possible to theorize which moiety in particular–either hanan (unmarked) or hurin (marked)–each 
+pachaca belongs to, as well as which khipu pendant cord attachment type–either verso 
+(unmarked) or recto (marked)–was used to signify each moiety group in the six Santa Valley 
+khipus. 
+ 
+Pachaca 
+# of Tributaries 
+Position on Padrón 
+Newly Proposed Moiety 
+Namus 
+18 
+1 
+Verso (Hanan) 
+Upper (Collana) 
+Corongo 
+23 
+2 
+Recto (Hurin) 
+Upper (Collana) 
+Cuyuchin 
+9 
+3 
+Verso (Hanan) 
+Middle (Payan) 
+Cusca 
+7 
+4 
+Recto (Hurin) 
+Middle (Payan) 
+Guauyan 
+41 
+5 
+Verso (Hanan) 
+Lower (Cayao) 
+Ucore 
+32 
+6 
+Recto (Hurin) 
+Lower (Cayao) 
+Table 6. Padrón position compared to newly proposed moiety and number of tributaries 
+ 
+Additionally, this possible decipherment may reveal an asymmetrical distribution of the 
+actual tribute paid by each moiety, again, data which were not recorded by the 1670 revisita 
+(Medrano and Urton 2018: 13–16; Urton 2017: 232–235). Recall that, it was previously 
+hypothesized that the knot value of the first cord in each six-cord group (the “identifier” cord) 
+represents the tribute paid by each individual (Urton 2017: 220–221). Therefore, in total, the 
+khipus record the “verso” moiety (i.e. Namus, Cuyuchin, and Guauyan) as having paid 381 
+24 
+
+ 
+pesos, whereas the “recto” moiety (i.e. Corongo, Cusca, and Ucore) only appears to have paid 86 
+pesos.14 At the individual level, each member of the “verso” moiety paid on average about 5.45 
+pesos compared to an average of about 1.4 pesos paid by each member of the “recto” moiety. 
+Such an asymmetrical distribution of tribute payments may hint at negotiations or agreements 
+made between the two moieties (Urton 2017: 232—235). If this were the case, such social 
+bartering was apparently unknown to, or deemed unimportant by, the Spanish scribe of the 1670 
+document. 
+ 
+3.5. Further Evidence for the Proposed Decipherment  
+The newly proposed moiety alignment, and the designation of hanan (unmarked) 
+affiliation through verso attachments and hurin (marked) affiliation through recto attachments, 
+can also be corroborated by other structures embedded in the six Santa Valley khipus. These 
+include: 1) the frequency of recto/verso attachments found on the Santa Valley khipus, 2) the 
+primacy of the verso cords on KH0326, and 3) an unmarked/marked relationship suggested by 
+the kayte of KH0327 and KH0323. 
+First, as a simple check, Urton (2003: 145) has suggested that for paired khipu signs, the 
+unmarked (default) sign will occur more frequently than its paired marked sign. This notion is 
+clearly reflected in the Santa Valley khipus, which have a higher frequency of verso attachments 
+when compared to recto attachments. 
+ 
+Second, the mix of recto and verso attachments found on KH0326 allows us to further 
+test the hanan (unmarked) decipherment of verso attachments. Note that the verso attached cords 
+on KH0326 are primarily located on the first half of the primary cord, followed by a gap and 
+25 
+
+ 
+then a majority of recto cords. While the presence of both recto and verso attachments on 
+KH0326 appears to record tribute payments from members of both moieties, this in no way 
+necessitates the existence of a “mixed” ayllu containing members from both moieties. In fact, 
+Medrano and Urton (2018) instead posit that the mix of both attachment types found on KH0326 
+could be explained by a “by tribute paid” sorting system by which KH0326 constitutes “some 
+sort of ‘remainder’ category,” with odd tributaries from both the hanan and hurin moieties being 
+recorded together for purely administrative purposes (Medrano and Urton 2018: 16). Therefore, 
+the primacy of the verso cords on KH0326 is signaled both spatially, by their position along the 
+primary cord (i.e. appearing first), and also through their verso knot attachments. Garcilaso de la 
+Vega ([1609] 2006: 46) discusses the importance of spatially ranked ordering in khipu cords, 
+noting that “objects that had no special colors were arranged in order, beginning with the most 
+important and proceeding to the least.” This type of data redundancy, through both signs and 
+spatial positioning, has been similarly noted by Hyland (2014). In a modern herding khipu 
+collected by Max Uhle, Hyland (2014: 645) observed that while S-twist cords were used to 
+signify female sheep and Z-twist cords were used to signify male sheep, these two categories 
+were also separated spatially. 
+Finally, the tassels, or kaytes (also caytes), found among the Santa Valley khipus may 
+signal both their genre, as tributary khipus, while also hinting at moiety affiliation. Although 
+Salomon (2004: 274) wrote that “three of Radicati’s six [Santa Valley khipu] have knobs or tufts 
+[. . .] at the redoubled end of their main cords,” and later Hyland (2020: 30) wrote that “only one 
+of the six Santa Valley khipus analysed by Urton has a kayte,” there are actually two Santa 
+Valley khipus, KH0327 and KH0323, which bear kaytes at the start of their primary cords 
+(Radicati di Primeglio 2006: 163).15 Hyland (2020) has suggested that kaytes may signify the 
+26 
+
+ 
+genre of Inka-style khipus, and she has already compared the orange and yellow kayte found on 
+KH0323 with a similar kayte found on a 1930s labor accounting khipu from Anchucaya (Hyland 
+2016; 2020).  
+Yet, aside from simply denoting genre, perhaps the kaytes of KH0327 and KH0323 were 
+also used to signal moiety affiliation. In line with the verso/hanan and recto/hurin hypothesis, 
+KH0327, which contains only verso (unmarked) pendant cords, bears a monochrome pale yellow 
+tassel, while KH0323, which contains only recto (marked) pendant cords, bears the dual-colored 
+pale yellow and dark orange tassel. Thus, similar to how adding the suffix “-ntin” to khallu 
+transforms it from an unmarked to a marked word (i.e. khalluntin), the yellow tassel may be 
+viewed as signaling an unmarked category, whereas the addition of orange to the tassel may 
+transform it to signal a marked category. The use of a lightly colored tassel to represent an 
+unmarked category (the hanan moiety) and the mix of a light and dark color to represent a 
+marked category (the hurin moiety) is also consistent with Clindaniel’s (2019) findings on color 
+and markedness among Inka era khipu pendant cords. Clindaniel (2019: 88) hypothesizes a 
+“hierarchical relationship” between pendant cord color categories in which solid light colors are 
+ranked the highest, followed by mottled colors, barber-poled colors, and, lastly, solid dark colors. 
+Although this typology is not a clean binary, these “transitional colors,” between solid light 
+(unmarked) and solid dark (marked), “can then be hierarchically conceived as more marked than 
+light colors, but less marked than dark colors” (Clindaniel 2019: 82). Therefore, the kayte of 
+KH0327 and KH0323 may signal both their genre, as tributary khipus, while also hinting at 
+moiety affiliation.  
+ 
+27 
+
+ 
+4. CORD COLOR AND TRIBUTARY IDENTITY 
+With the pachaca level hierarchy hypothesized by this article for 1670 San Pedro de 
+Corongo, the next logical step is attempting to match Santa Valley khipu data directly with each 
+tributary named in the 1670 revisita. On this front, Medrano and Urton (2018: 18–19) speculate 
+that the color of each six-cord group could carry information pertaining to individuals such as 
+their names, noting 32 unique color combinations among the six-cord groups on Santa Valley 
+khipus and 30 unique first names in the padrón. If their hypothesis is correct, then a numerical 
+correlation between the number of unique first names and unique color combinations should still 
+hold within the moieties themselves. Therefore, to test their theory, this article separates the 
+unique first names as well as the unique color patterns into their respective moiety affiliations 
+based on the new alignment. 
+Unfortunately, the new moiety alignment results in a “verso” moiety with 23 unique first 
+names in conjunction with 27 unique color patterns, and a “recto” moiety with 25 unique first 
+names in conjunction with only 14 unique color patterns. Yet, an examination of these 
+discrepancies reveals that they are not attributable to the newly proposed moiety alignment 
+suggested in this article, but instead stem from the lack of color diversity found within the Santa 
+Valley khipus which contain recto cords. While the four Santa Valley khipus containing verso 
+cords (KH0324, KH0325, KH0326, KH0327) carry over 81% of all the color patterns seen 
+across all the six khipus, the three khipus which contain recto cords (KH0323, KH0326, and 
+KH0328) carry less than 44% of the color patterns seen across all six khipus.16 
+The lack of color diversity among the Santa Valley khipus with recto cords lies in the 
+repetition of color patterns on the two entirely recto khipus, KH0323 and KH0328. On KH0328, 
+for instance, the color patterns of cord groups 1-5 (LG-W, RL, AB, W, RB) are repeated, in the 
+28 
+
+ 
+same order, in cord groups 6-10.17 In fact, both KH0323 and KH0328 exhibit what could be 
+called “seriated-banding,” in which cords are split into color bands, with those larger color bands 
+then repeating in a seriated fashion across a single khipu (fig. 4).18 The seriated-banding on 
+KH0323 is most apparent in the second half of the khipu, where the color bands of W, RB, AB, 
+YB are clearly repeated four times in a row in cord groups 33-48 and may even appear earlier in 
+cord groups 21-32.19 While colors recorded for the earlier sections of KH0323 may not exactly 
+match the later seriated pattern, the slight discrepancies in colors likely come from the subjective 
+nature by which scholars record khipu color.20 
+Figure 4. An example of seriated-banding, like that seen on KH0323, by which khipu cords form 
+both individual bands of color (i.e. W, RB, YB, MB) and these bands then repeat in a seriated 
+fashion. 
+ 
+Based on these observations of color/name frequencies and of seriated-banding, it does 
+not seem likely that KH0323 and KH0328 used color to directly sign names. Rather, the 
+seriated-banding in KH0323 and KH0328 may encode other important Andean structures, such 
+as the internal social hierarchies of a moiety or pachaca/ayllu. In highland Tupicocha, Peru, for 
+29 
+
+ 
+example, Salomon (2004, 189–92) notes that ayllu-internal paperwork commonly lists members 
+by seniority and he suggests that ayllu members may have been similarly seriated within khipus 
+according to rank. While the lack of evidence for KH0323 and KH0328 to be directly recording 
+names with color does not completely negate a similar idea for the verso Santa Valley khipus, it 
+is certainly not very supportive. 
+Perhaps, rather than color, or color alone, other means were used in combination to 
+denote each individual. For instance, Radicati reported finding “strands of human hair mixed 
+with the cotton fiber on some cords” while studying KH0325 and KH0326 (Radicati di Primeglio 
+2006: 165). Human hair in khipu construction is not unheard of, with several cords from Laguna 
+de los Cóndores containing human hair (Urton 2007), and at least one khipu, studied by Pereyra 
+(1999), being constructed almost entirely from human hair. Perhaps human hair, whether 
+symbolically or practically, aided khipukamayuq(s) in their representation of individuals. 
+ 
+5. CONCLUSIONS 
+Through the use of combinatorics, this article has demonstrated that an optimal moiety 
+alignment exists for the six pachacas of 1670 San Pedro de Corongo–different from that 
+proposed by Medrano and Urton’s (2018)–and can be corroborated by additional structures found 
+in the six Santa Valley khipus. The discovery of this new alignment may afford an expanded 
+reading of these khipus and has led to the possible decipherment of several novel pieces of 
+information: 1) the exact social hierarchy of the six pachacas of 1670 San Pedro de Corongo, 
+and 2) the first identification of the verso attachment being used as an unmarked sign (to 
+represent the hanan moiety) and the recto attachment being used as a marked sign (to represent 
+the hurin moiety).  
+30 
+
+ 
+Moreover, the use of combinatorics may offer a generalizable strategy for ethnohistorians 
+working with other multilevel data sets. Attempting to decipher the Santa Valley khipus will only 
+aid in our understanding of similarly structured khipus and allow for the further refinement of the 
+historical record in tandem with historic documents. For instance, khipu KH0055 is color banded 
+and bears several six-cord groups which appear to follow many of the same notational principles 
+identified in the Santa Valley khipus.21 
+Importantly, the enrichment of the 1670 colonial document by means of six Inka-style 
+khipu presents a unique case, one in which the study of Indigenous records (i.e. khipu) can be 
+used to inform a colonial document – and, in the process, our understanding of Indigenous 
+practices, lifeways, and materials. This is particularly relevant for areas, like that surrounding 
+San Pedro de Corongo, which still lack sufficient archival documentation for this time period 
+(León Gómez 2018: 23). Now, the once simple list of tributaries on the 1670 revisita may be 
+enriched by notions of complex social hierarchies, nuanced by local tribute payment agreements 
+and negotiations. 
+Furthering our understanding of the Santa Valley khipus should inspire continued 
+searches for additional pertinent colonial documents, as well as more research into the 
+colonial-era transformations of the Santa Valley. Until other possible khipu-document matches 
+are brought to light, the six Santa Valley khipus, in conjunction with the 1670 revisita of San 
+Pedro de Corongo, remain a highly promising opportunity for the decipherment of 
+non-numerical khipu signs. 
+ 
+31 
+
+ 
+Acknowledgments 
+I am grateful to Idabelle Paterson, Manuel Medrano, Dr. Jon Clindaniel, Dr. Bill Fash, Dr. Matt 
+Liebmann, Dr. Jason Ur, and my numerous colleagues who provided thoughtful comments on 
+earlier drafts of this article. I also want to thank Drs. Bill Fash, Matt Liebmann, and Jason Ur. All 
+translations are my own unless otherwise noted. 
+ 
+Notes 
+1. The six khipus belong to the Biblioteca Museo Temple Radicati collection in Lima, Peru 
+(Medrano 2021). 
+2. Radicati (2006: 216) believed six-cord groups were the key to khipu decipherment, and he 
+argued that each color band, in combination with its knots, could be viewed as an ideogram, 
+though this idea has not been adopted more broadly. 
+3. Note that 133 x 6 = 798, not 804; six pendant cords do not belong to six-cord groups. 
+4. A revisita (revisit) was a Spanish colonial administrative procedure for gathering new census 
+data to reassess tribute requirements based on population size (Urton 2017: 218). 
+5. This is slightly more than the approximately 363 pesos owed if each tributary paid their full 2 
+pesos, 7 reales and 3 quartillos. 
+6. The list of names has been reproduced several times (see Zevallos Quiñones 1991; Urton 
+2017; Medrano and Urton 2018). 
+7. Recall that, the 1670 revisita states that there are 132 tax-payers of San Pedro de Corongo, 
+yet only explicitly lists 130 of their names. 
+32 
+
+ 
+8. One can only speculate regarding the meaning of the remaining five cords in each six-cord 
+group; it may be that they recorded additional forms of tribute other than currency (Urton 
+2017: 230-233). 
+9. This knot is commonly known as a cow hitch or lark’s-head knot. 
+10. Corongo, Guauyan, and Cusca sum to within one of the number of verso attachments, and 
+Namus, Cuyuchin, and Ucore sum to within four of the number of recto attachments. 
+11. There are "n choose k" ways to choose an (unordered) subset of k elements from a fixed set 
+of n elements, where “n choose k” = 
+ = C(n, k) = n!/(k!(n-k)!). 
+𝑛
+𝑘
+12. There are 133 six-cord groups and 130 tributary names listed on the 1670 revisita, so 
+|133-130|=3. In the newly proposed moiety alignment, there are 70 verso six-cord groups 
+matched with 68 tributaries and 63 recto six-cord groups matched with 62 tributaries. 
+Therefore, |70-68| + |63-62| = 2 + 1 = 3. 
+13. Two previously unmentioned scribal marks on the padrón are the word “ojo” written before 
+the names juo po haçaña hijo de coxo and po joseph hijo del coxo, suggesting the scribe had a 
+reason to draw attention to these two individuals. 
+14. The total verso tribute amount is unknown due to broken cords, but is likely 381 or 382 pesos 
+(Urton 2017: 229). 
+15. KH0327 and KH0323 are also the only two Santa Valley khipus with Z-plied primary cords 
+and primary cords involving nested barber pole color patterns.  
+16. Note that 81% and 44% do not make 100% due to the overlap of color patterns across the 
+mixed recto and verso khipu KH0326. 
+33 
+
+ 
+17. Capitalized letters are used to represent yarn colors (e.g. W = white and AB = light brown), 
+which can then be combined in several ways (e.g. - = barber-poled, : = mottled, and / = 
+segmented). Therefore, “W-AB” represents a white and light brown barber-poled cord. 
+18. Milillo (2020: 268, 272) has noted a similar patterning on a khipu from the Pigorini Museum 
+in Rome, which contains “a seriation of paired colour bands.” 
+19. See Radicati di Primeglio (2006: 204) for a table showing these repetitions. 
+20. For example, the colors recorded for the Santa Valley khipus in 2005 by Carrie J. Brezine and 
+Gary Urton do not always match those recorded by Radicati di Primeglio (2006). 
+21. The value of each pendant cord seems to loosely adhere to a set of numerical relations based 
+on that cord's position within its six-cord group (see Urton 2017: 227). Additionally, for both 
+KH0055 and the six Santa Valley khipus, the first and last cord within each six-cord group 
+does not bear any subsidiary attachments. 
+ 
+References 
+Andersen, Henning. 1989. “Markedness theory—the first 150 years.” Markedness in synchrony 
+and diachrony. Mouton de Gruyter Berlin, 11–46. 
+Burger, Richard, and Lucy Salazar-Burger. 1993. “The Place of Dual Organization in Early 
+Andean Ceremonialism: A Comparative Review.” Senri Ethnological Studies 37: 97–116. 
+Ascher, Marcia, and Robert Ascher. (1981) 1997. Mathematics of the Incas: Code of the Quipu. 
+New York, NY: Dover Publications. 
+Burger, Richard, and Lucy Salazar-Burger. 1993. “The Place of Dual Organization in Early 
+Andean Ceremonialism: A Comparative Review.” Senri Ethnological Studies 37: 97–116. 
+Cherkinsky, Alexander, and Gary Urton. 2014. “Radiocarbon Chronology of Andean Khipus.” 
+Open Journal of Archaeometry 2 (1): 32–36. 
+Clindaniel, Jon. 2019. “Toward a Grammar of the Inka Khipu: Investigating the Production of 
+Non-Numerical Signs.” PhD diss., Harvard University. 
+Cook, Noble David. 1977. “La visita de los Conchucos por Cristóbal Ponce de León, 1543.” 
+Historia y Cultura 10:23–45. 
+Conklin, William J. 1982. “The Information System of Middle Horizon Quipus.” Annals of the 
+New York Academy of Sciences 385 (1): 261–81. 
+Conklin, William J. 2002. “A Khipu Information String Theory.” In Narrative Threads: 
+Accounting and Recounting in Andean Khipu, 51–86. Austin, TX: University of Texas 
+34 
+
+ 
+Press. 
+Contreras, Daniel A. 2022. “Stages, Periods, and Radiocarbon: 14C Dating in the Archaeology 
+of the Central Andes.” Ñawpa Pacha 42 (2): 205–33. 
+D’Altroy, Terence N. 2015. “Funding the Inka Empire.” The Inka Empire: A Multidisciplinary 
+Approach, 97–118. Austin, TX: University of Texas Press. 
+De La Vega, Garcilaso. (1609) 2006. The Royal Commentaries of the Incas and General History 
+of Peru, Abridged. Indianapolis, IN: Hackett Publishing. 
+Ghezzi, Ivan, Manuel Medrano, Alcides Alvarez, Alan G. Hogg, Dominika Sieczkowska, 
+Andrzej Rakowski, and Jacek Pawlyta. 2023. “Refining Khipu Absolute Chronology via 
+Bayesian Modeling: New Evidence from the Santa Valley.” Paper presented at the 
+conference “Symmetry, Repetition, and Pattern Recognition in Andean Khipus,” 
+Boundary End Archaeology Research Center, Barnardsville, NC, August 10, 
+Google Arts & Culture. n.d. “Khipus and Written Documents.” Google Arts & Culture. Accessed 
+March 7, 2023. https://artsandculture.google.com/story/TwURueXdUOqKzA?hl=en. 
+Hogg, Alan G., Timothy J. Heaton, Quan Hua, Jonathan G. Palmer, Chris SM Turney, John 
+Southon, Alex Bayliss, Paul G. Blackwell, Gretel Boswijk, and Christopher Bronk 
+Ramsey. 2020. “SHCal20 Southern Hemisphere Calibration, 0–55,000 Years Cal BP.” 
+Radiocarbon 62 (4): 759–78. 
+Hyland, Sabine. 2014. “Ply, Markedness, and Redundancy: New Evidence for How Andean 
+Khipus Encoded Information.” American Anthropologist 116 (3): 643–48. 
+Hyland, Sabine. 2016. “How Khipus Indicated Labour Contributions in an Andean Village: An 
+Explanation of Colour Banding, Seriation and Ethnocategories.” Journal of Material 
+Culture 21 (4): 490–509. 
+Hyland, Sabine. 2020a. “Subject Indicators and the Decipherment of Genre on Andean Khipus.” 
+Anthropological Linguistics 62 (2): 137–58. https://doi.org/10.1353/anl.2020.0004. 
+Hyland, Sabine. 2020b. “The Meaning of Seriation and Colour-Banding on Quipus: A 
+Decipherment Based on the Labour Accounting Quipus of Huarochirí.” In Quipus y 
+Quipucamayoc. Codificación y Administración En El Antiguo Perú : Quipus and 
+Quipucamayoc. Encoding and Administration in Ancient Peru., 216–51. Peru: EY, Ernst 
+& Young. 
+Hyland, Sabine, Gene A. Ware, and Madison Clark. 2014. “Knot Direction in a 
+Khipu/Alphabetic Text from the Central Andes.” Latin American Antiquity 25 (2): 
+189–97. 
+León Gómez, Miguel. 2018. Entre quebradas y montañas: una historia regional de Conchucos, 
+siglos XVI-XX. Primera edición. Lima, Peru: Oneonta, NY: TAREA ; SUNY Oneonta. 
+Locke, L. Leland. 1912. “The Ancient Quipu, a Peruvian Knot Record.” American 
+Anthropologist 14 (2): 325–32. 
+Locke, L. Leland. 1923. The Ancient Quipu or Peruvian Knot Record. American museum of 
+natural history. 
+Locke, L. Leland. 1927. A Peruvian Quipu. Vol. 5. Museum of the American Indian, Heye 
+Foundation. 
+Mackey, Carol J. 2002. “The Continuing Khipu Traditions: Principles and Practices.” In 
+Narrative Threads, edited by Jeffrey Quilter and Gary Urton, 320–48. New York, NY: 
+University of Texas Press. https://doi.org/10.7560/769038-015. 
+Mannheim, Bruce. 1986. “Popular Song and Popular Grammar, Poetry and Metalanguage.” Word 
+37 (1–2): 45–75. 
+35 
+
+ 
+Medrano, Manuel. 2021. Quipus: Mil Años de Historia Anudada En Los Andes y Su Futuro 
+Digital. Lima, Peru: Planeta. 
+Medrano, Manuel, and Ashok Khosla. 2023. “How Can Data Science Contribute to 
+Understanding the Khipu Code?” Manuscript under submission, November 5, typescript. 
+Medrano, Manuel, and Gary Urton. 2018. “Toward the Decipherment of a Set of Mid-Colonial 
+Khipus from the Santa Valley, Coastal Peru.” Ethnohistory 65 (1): 1–23. 
+Milillo, Lucrezia. 2020. “New Perspectives on Khipu Semantics Based on a Khipu in the 
+Pigorini Museum in Rome, Italy.” In Quipus y Quipucamayoc. Codificación y 
+Administración En El Antiguo Perú : Quipus and Quipucamayoc. Encoding and 
+Administration in Ancient Peru., 252–87. Peru: EY, Ernst & Young. 
+Murro, Juan Antonio. 2019. Written in Knots: Undeciphered Accounts of Andean Life. 
+Washington, D.C.: Dumbarton Oaks Research Library & Collection. 
+Nordenskiöld, Erland. 1925. The Secret of the Peruvian Quipus. 6. Erlanders boktryckeri 
+aktiebolag. 
+OKR Team. 2022. “The Open Khipu Repository.” Zenodo. 
+https://doi.org/10.5281/zenodo.6908343. 
+Pärssinen, Martti. 1992. Tawantinsuyu: The Inca State and Its Political Organization. Studia 
+Historica (Helsinki, Finland) 43. Helsinki: SHS : Distributer, TIEDEKIRJA. 
+Pereyra Sánchez, Hugo. 1999. “Descripción de Un Quipu Con Cuerdas Entorchadas.” Scientia: 
+Revista Del Centro de Investigación de La Universidad Ricardo Palma 1 (2): 127–52. 
+Radicati di Primeglio, Carlos. 1951. Introducción al Estudio de Los Quipus. Vol. 1. Sociedad 
+Peruana de Historia. 
+Radicati di Primeglio, Carlos. 1964. La “Seriación” Como Posible Clave Para Descifrar Los 
+Quipus Extranumerales. Vol. 6. Universidad Nacional Mayor de San Marcos. 
+Radicati di Primeglio, Carlos. 2006. Estudios sobre los quipus. Edited by Gary Urton. 1a ed. 
+Serie Clásicos sanmarquinos. Lima, Peru: Fondo Editorial Universidad Nacional Mayor 
+de San Marcos. 
+Salomon, Frank. 2004. The Cord Keepers: Khipus and Cultural Life in a Peruvian Village. Latin 
+America Otherwise. Durham, NC: Duke University Press. 
+Salomon, Frank. 2013. “The Twisting Paths of Recall: Khipu (Andean Cord Notation) as 
+Artifact.” Writing as Material Practice, 15. 
+Uhle, Max. 1897. A Modern Kipu from Cutusuma, Bolivia. Author’s ed. Philadelphia: Free 
+Museum of Science and Art of the University of Pennsylvania. 
+Urton, Gary. 1993. “Moieties and Ceremonialism in the Andes: The Ritual Battles of the 
+Carnival Season in Southern Peru.” Senri Ethnological Studies 37: 117–42. 
+Urton, Gary. 2003. Signs of the Inka Khipu: Binary Coding in the Andean Knotted-String 
+Records. University of Texas Press. 
+Urton, Gary. 2007. The Khipus of Laguna de Los Cóndores. Nuevas Imágenes. 
+Urton, Gary. 2011. “Tying the Archive in Knots, or: Dying to Get into the Archive in Ancient 
+Peru.” Journal of the Society of Archivists 32 (1): 5–20. 
+https://doi.org/10.1080/00379816.2011.563100. 
+Urton, Gary. 2017. Inka History in Knots: Reading Khipus as Primary Sources. University of 
+Texas Press. 
+Urton, Gary, and Primitivo Nina Llanos. 1997. The Social Life of Numbers: A Quechua Ontology 
+of Numbers and Philosophy of Arithmetic. Austin, TX: University of Texas Press. 
+Wernke, Steven A. 2013. Negotiated Settlements: Andean Communities and Landscapes under 
+36 
+
+ 
+Inka and Spanish Colonialism. Gainesville, FL: University Press of Florida. 
+Zevallos Quiñones, Jorge. 1991. “Padrón de Indios Tributarios Recuayes: Conchucos 1670.” In 
+Etnohistoria Del Área Viru Santa: Un Avance Documental (Siglos XVI—XIX). Trujillo, 
+Peru: Instituto Departamental de Cultura—La Libertad, Direccion de Patrimonio Cultural 
+Monumental de la Nación, Proyecto Especial de Irrigacion Chavimochic. 
+Zuidema, Reiner Tom. 1964. The Ceque System of Cuzco: The Social Organization of the 
+Capital of the Inca. Vol. 50. Brill Archive. 
+ 
+ 
+ 
+37 

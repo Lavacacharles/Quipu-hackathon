@@ -1,0 +1,33 @@
+# Documentación en PDF / PowerPoint (material de terceros y organizadores)
+*.pdf
+*.pptx
+*.ppt
+docs/kb/sources/img/
+
+# Archivos para agentes de IA
+AGENTS.md
+CLAUDE.md
+.claude/
+docs/prompts/
+
+# Duplicado exacto de hackaton-quipu-2026/dataset/processed/group-patterns.json (44 MB)
+data/processed/front/group-patterns.json
+
+# Python / Node / builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+dist/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xdv
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,806 @@
+{
+  "description": "Numbers quoted in the paper and the pitch, with where each comes from. build.py turns them into LaTeX macros (presentation/generated/results.tex). Edit here, never in the .tex files.",
+  "snapshot_date": "2026-11-28",
+  "corpus_revision": "00f56d77fd021ead55177dd046c34340638c2609",
+  "sources": {
+    "evidence": {
+      "branch": "quipu-evidence-handoff",
+      "commit": "a62f7e3",
+      "status": "merged into scientific-standards on 2026-11-28 together with evidence-viewer and react-viewer",
+      "commands": [
+        "python3 analysis/run.py --permutations 999 --seed 1549",
+        "python3 analysis/rank_experiment.py",
+        "python3 analysis/closure_study.py",
+        "python3 analysis/branch_similarity.py"
+      ],
+      "outputs": ["dataset/processed/findings.json", "dataset/processed/rank-experiment.json"],
+      "docs": [
+        "docs/visual-search-findings.md",
+        "docs/ranking-and-closure.md",
+        "docs/refined-segmentation.md",
+        "docs/incahuasi-sequence-validation.md"
+      ],
+      "note": "Re-run on 2026-11-28 on the merged tree: findings.json, rank-experiment.json, closure-study.json (seed 1681) and branch-similarity.json give these values, and the regenerated visual-search.json has the same content as the copy committed on react-viewer. Value coverage and the evaluable funnel come from docs/visual-search-findings.md; segmentation from docs/refined-segmentation.md (needs scikit-learn and XGBoost, not re-run); Incahuasi from docs/incahuasi-sequence-validation.md; Santa from docs/visual-search-handoff.md."
+    },
+    "reconstruction": {
+      "branch": "scientific-standards",
+      "commit": "c44720e",
+      "commands": ["python3 analysis/reconstruction/validate_corpus.py"],
+      "outputs": ["dataset/processed/reconstruction/validation.json"],
+      "docs": ["docs/research/2026-11-28-quipu-pipeline-audit.md"],
+      "note": "Counts and timings from dataset/processed/reconstruction/validation.json, re-run on the merged tree on 2026-11-28."
+    },
+    "specificity": {
+      "branch": "scientific-standards",
+      "commit": "working tree",
+      "commands": ["python3 analysis/huanuco_specificity.py"],
+      "outputs": ["dataset/processed/huanuco-specificity.json"],
+      "docs": ["docs/research/2026-11-28-analysis-status-and-specificity.md"],
+      "note": "Run on 2026-11-28 with 9,999 shuffles, seed 1552. Self-contained re-implementation of the pair rule; it reproduces the counts of analysis/run.py (3,756 / 1,040 / 972 windows, 344 matches in 130 records, placebos 396 and 110). p is floored at 1/10,000."
+    },
+    "level1": {
+      "branch": "Level 1 workspace (src/quipu/, outside this repository)",
+      "commit": "not versioned",
+      "commands": [
+        "python -I -X utf8 src/quipu/build_features.py",
+        "python -I -X utf8 src/quipu/build_similarity.py",
+        "python -I -X utf8 src/quipu/report_s2.py > data/processed/s2_tablas.md",
+        "python -I -X utf8 src/quipu/front_export.py",
+        "python -m pytest src/tests -q"
+      ],
+      "outputs": [
+        "data/processed/scores.parquet",
+        "data/processed/similarity_matrix.parquet",
+        "data/processed/similarities.parquet",
+        "data/processed/features_ficha.parquet",
+        "data/processed/front/huanuco-ranking.json",
+        "data/processed/front/group-patterns.json"
+      ],
+      "docs": [
+        "docs/results/s1_reporte.md",
+        "docs/results/s2_reporte.md",
+        "docs/results/uso_base_de_datos.md",
+        "docs/results/diccionario_de_datos.md",
+        "docs/results/hallazgos_contra_kb.md"
+      ],
+      "note": "Checked on 2026-11-29 against the parquet files and huanuco-ranking.json. Known pairs (V4), sensitivity and size correlations from data/processed/s2_tablas.md. The QU0150 alignment and the Level 1 ranks of the five Level 2 candidates come from the s_align evidence and rank fields of huanuco-ranking.json. The exported group-patterns.json has the same SHA-256 as dataset/processed/group-patterns.json at commit 8a30322. No permutation null for the ranking (session 3 not run): no significance is claimed."
+    }
+  },
+  "corpus": {
+    "records": 600,
+    "records_with_pendants": 587,
+    "records_reconstructed": 588,
+    "records_without_cords": 17,
+    "cords": 52706,
+    "knots": 107862,
+    "pendant_values_known": 24802,
+    "pendant_values_total": 37526,
+    "pendant_values_known_pct": 66.09,
+    "record_slots": 605
+  },
+  "model": {
+    "state_block": "(800 + 700) + 500 = 2000",
+    "local_block": "(800 + 580) + 500 = 1880",
+    "share_state_pct": 53.33,
+    "share_local_pct": 57.97,
+    "pair_tolerance_pp": 4,
+    "pair_band_low_pct": 49.33,
+    "pair_band_high_pct": 61.97,
+    "pair_min_groups_pendants": 2,
+    "pair_min_total": 20,
+    "full_tolerance_pp": 3.5
+  },
+  "funnel": {
+    "pair_windows": 3756,
+    "pair_windows_complete": 1040,
+    "pair_windows_evaluable": 972,
+    "pair_records_evaluable": 241,
+    "full_windows_complete": 4,
+    "full_records_complete": 2
+  },
+  "tests": {
+    "permutations": 999,
+    "seed": 1549,
+    "pair4_windows": {
+      "observed": 344,
+      "null_mean": 226.74,
+      "null_low": 203,
+      "null_high": 251,
+      "p": 0.001
+    },
+    "pair4_records": {
+      "observed": 130,
+      "null_mean": 114.53,
+      "null_low": 103,
+      "null_high": 126,
+      "p": 0.01
+    },
+    "pair2_windows": {
+      "observed": 183,
+      "null_mean": 137.34,
+      "null_low": 116,
+      "null_high": 159,
+      "p": 0.001
+    },
+    "pair6_windows": {
+      "observed": 413,
+      "null_mean": 292.62,
+      "null_low": 266,
+      "null_high": 317,
+      "p": 0.001
+    },
+    "placebo50_windows": {
+      "observed": 396,
+      "null_mean": 242.12,
+      "null_low": 219,
+      "null_high": 267,
+      "p": 0.001
+    },
+    "placebo70_windows": {
+      "observed": 110,
+      "null_mean": 131.22,
+      "null_low": 112,
+      "null_high": 150,
+      "p": 0.984
+    },
+    "full_windows": {
+      "observed": 0,
+      "null_mean": 0.001,
+      "p": 1.0
+    },
+    "pair4_windows_color_null": {
+      "observed": 344,
+      "null_mean": 239.16,
+      "p": 0.001
+    },
+    "color_within_pct": 53.64,
+    "color_across_pct": 25.97,
+    "color_gap_pp": 27.68,
+    "color_gap_null_pp": -2.86,
+    "color_gap_p": 0.001
+  },
+  "ranking": {
+    "weights": "30 % structure, 40 % numbers, 30 % color",
+    "window_width": 26,
+    "cohort": 445,
+    "eligible_records": 303,
+    "shuffles": 50,
+    "synthetic_trials": 120,
+    "synthetic_top1_blend": 118,
+    "synthetic_top1_numbers": 34,
+    "synthetic_top5_blend": 120,
+    "candidates": [
+      {
+        "rank": 1,
+        "quipu_id": "QU0124",
+        "okr_id": "KH0127",
+        "score": 0.658,
+        "structure": 0.75,
+        "numbers": 0.6,
+        "color": 0.65,
+        "first": 82,
+        "last": 107,
+        "control": 1
+      },
+      {
+        "rank": 2,
+        "quipu_id": "QU0488",
+        "okr_id": "KH0503",
+        "score": 0.61,
+        "structure": 0.81,
+        "numbers": 0.37,
+        "color": 0.72,
+        "first": 56,
+        "last": 81,
+        "control": 14
+      },
+      {
+        "rank": 3,
+        "quipu_id": "QU0098",
+        "okr_id": "KH0101",
+        "score": 0.594,
+        "structure": 0.84,
+        "numbers": 0.48,
+        "color": 0.5,
+        "first": 53,
+        "last": 78,
+        "control": 32
+      },
+      {
+        "rank": 4,
+        "quipu_id": "QU0110",
+        "okr_id": "KH0113",
+        "score": 0.591,
+        "structure": 0.64,
+        "numbers": 0.54,
+        "color": 0.61,
+        "first": 6,
+        "last": 31,
+        "control": 9
+      },
+      {
+        "rank": 5,
+        "quipu_id": "QU0424",
+        "okr_id": "KH0439",
+        "score": 0.588,
+        "structure": 0.75,
+        "numbers": 0.45,
+        "color": 0.62,
+        "first": 2,
+        "last": 27,
+        "control": 15
+      }
+    ]
+  },
+  "controls": {
+    "incahuasi_pairs": 3,
+    "incahuasi_p": 0.001,
+    "santa_peak_series": 61,
+    "santa_series": 69,
+    "closure": {
+      "seed": 1681,
+      "permutations": 999,
+      "singleton_end": {
+        "records": 23,
+        "observed": 0,
+        "null_mean": 0.61,
+        "p": 1.0
+      },
+      "final_pair": {
+        "records": 462,
+        "observed": 10,
+        "null_mean": 13.99,
+        "p": 0.901
+      },
+      "final_four": {
+        "records": 464,
+        "observed": 33,
+        "null_mean": 41.27,
+        "p": 0.937
+      }
+    }
+  },
+  "segmentation": {
+    "specialists": 14,
+    "pairs": 36674,
+    "records": 583,
+    "folds": 5,
+    "f1_pct": 48.63,
+    "precision_pct": 47.16,
+    "recall_pct": 50.19,
+    "baseline_f1_pct": 46.41,
+    "gain_pp": 2.22,
+    "gain_ci_low_pp": 0.44,
+    "gain_ci_high_pp": 3.8,
+    "band_pairs": 161,
+    "band_records": 89,
+    "band_pairs_on_catalog_groups": 18
+  },
+  "reconstruction": {
+    "records_failed": 0,
+    "validation_seconds": 78.6,
+    "python_tests": 52,
+    "node_tests": 7,
+    "color_changing_cords": 1790,
+    "broken_or_cut_cords": 8707,
+    "kh0083_fps": 120,
+    "analysis_tests": 64,
+    "turns_recorded": 19670,
+    "turns_from_value": 4238,
+    "turns_unknown": 163,
+    "color_changes_with_ranges": 1513,
+    "scene_median_ms": 56,
+    "model_median_ms": 32,
+    "largest_record_cords": 1831,
+    "largest_record_seconds": 0.91,
+    "knots_past_cord_end": 337
+  },
+  "specificity": {
+    "permutations": 9999,
+    "seed": 1552,
+    "band_low_pct": 49.3,
+    "band_high_pct": 62.0,
+    "placebo_low_pct": 43.7,
+    "placebo_high_pct": 56.3,
+    "pair_also_placebo": 250,
+    "placebo_only": {
+      "observed": 146,
+      "null_mean": 102.83,
+      "null_low": 85,
+      "null_high": 121,
+      "p": 0.0001
+    },
+    "overlap": {
+      "observed": 250,
+      "null_mean": 138.74,
+      "null_low": 119,
+      "null_high": 159,
+      "p": 0.0001
+    },
+    "huanuco_only": {
+      "observed": 94,
+      "null_mean": 87.34,
+      "null_low": 71,
+      "null_high": 104,
+      "p": 0.237
+    },
+    "mirror": {
+      "observed": 75,
+      "null_mean": 86.58,
+      "null_low": 70,
+      "null_high": 104,
+      "p": 0.925
+    },
+    "exactly_equal": {
+      "observed": 49,
+      "null_mean": 13.4,
+      "null_low": 7,
+      "null_high": 20,
+      "p": 0.0001
+    },
+    "four_windows": 2557,
+    "four_evaluable": 393,
+    "two_block_generic": {
+      "observed": 44,
+      "null_mean": 12.62,
+      "null_low": 7,
+      "null_high": 19,
+      "p": 0.0001
+    },
+    "two_block_ordered": {
+      "observed": 9,
+      "null_mean": 3.2,
+      "null_low": 0,
+      "null_high": 7,
+      "p": 0.003
+    },
+    "shape_threshold": 0.05,
+    "shape_g1": {
+      "observed": 99,
+      "null_mean": 73.05,
+      "null_low": 61,
+      "null_high": 86,
+      "p": 0.0001,
+      "eligible": 411
+    },
+    "shape_g2": {
+      "observed": 1,
+      "null_mean": 1.19,
+      "null_low": 0,
+      "null_high": 4,
+      "p": 0.707,
+      "eligible": 316
+    },
+    "shape_g3": {
+      "observed": 0,
+      "null_mean": 0.03,
+      "null_low": 0,
+      "null_high": 1,
+      "p": 1.0,
+      "eligible": 227
+    },
+    "shape_g4": {
+      "observed": 1,
+      "null_mean": 0.01,
+      "null_low": 0,
+      "null_high": 0,
+      "p": 0.008,
+      "eligible": 128
+    },
+    "shape_g5": {
+      "observed": 2,
+      "null_mean": 5.64,
+      "null_low": 2,
+      "null_high": 10,
+      "p": 0.979,
+      "eligible": 344
+    },
+    "multi_two": {
+      "observed": 2,
+      "null_mean": 1.47,
+      "null_low": 0,
+      "null_high": 4,
+      "p": 0.437
+    },
+    "multi_three": {
+      "observed": 0,
+      "null_mean": 0.02,
+      "null_low": 0,
+      "null_high": 0,
+      "p": 1.0
+    },
+    "profile": [
+      {
+        "from_pct": 30,
+        "observed": 9,
+        "null_mean": 21.34,
+        "null_low": 13,
+        "null_high": 31
+      },
+      {
+        "from_pct": 32,
+        "observed": 16,
+        "null_mean": 23.03,
+        "null_low": 14,
+        "null_high": 33
+      },
+      {
+        "from_pct": 34,
+        "observed": 23,
+        "null_mean": 24.43,
+        "null_low": 15,
+        "null_high": 34
+      },
+      {
+        "from_pct": 36,
+        "observed": 27,
+        "null_mean": 27.48,
+        "null_low": 18,
+        "null_high": 38
+      },
+      {
+        "from_pct": 38,
+        "observed": 10,
+        "null_mean": 27.3,
+        "null_low": 18,
+        "null_high": 38
+      },
+      {
+        "from_pct": 40,
+        "observed": 26,
+        "null_mean": 32.93,
+        "null_low": 23,
+        "null_high": 44
+      },
+      {
+        "from_pct": 42,
+        "observed": 45,
+        "null_mean": 31.92,
+        "null_low": 22,
+        "null_high": 43
+      },
+      {
+        "from_pct": 44,
+        "observed": 43,
+        "null_mean": 34.59,
+        "null_low": 24,
+        "null_high": 46
+      },
+      {
+        "from_pct": 46,
+        "observed": 57,
+        "null_mean": 36.69,
+        "null_low": 26,
+        "null_high": 49
+      },
+      {
+        "from_pct": 48,
+        "observed": 59,
+        "null_mean": 37.27,
+        "null_low": 26,
+        "null_high": 49
+      },
+      {
+        "from_pct": 50,
+        "observed": 118,
+        "null_mean": 50.07,
+        "null_low": 38,
+        "null_high": 63
+      },
+      {
+        "from_pct": 52,
+        "observed": 58,
+        "null_mean": 37.3,
+        "null_low": 26,
+        "null_high": 50
+      },
+      {
+        "from_pct": 54,
+        "observed": 43,
+        "null_mean": 34.79,
+        "null_low": 24,
+        "null_high": 46
+      },
+      {
+        "from_pct": 56,
+        "observed": 49,
+        "null_mean": 33.0,
+        "null_low": 22,
+        "null_high": 44
+      },
+      {
+        "from_pct": 58,
+        "observed": 25,
+        "null_mean": 29.89,
+        "null_low": 20,
+        "null_high": 41
+      },
+      {
+        "from_pct": 60,
+        "observed": 32,
+        "null_mean": 30.51,
+        "null_low": 20,
+        "null_high": 41
+      },
+      {
+        "from_pct": 62,
+        "observed": 15,
+        "null_mean": 27.2,
+        "null_low": 18,
+        "null_high": 37
+      },
+      {
+        "from_pct": 64,
+        "observed": 35,
+        "null_mean": 25.2,
+        "null_low": 16,
+        "null_high": 35
+      },
+      {
+        "from_pct": 66,
+        "observed": 25,
+        "null_mean": 23.24,
+        "null_low": 14,
+        "null_high": 33
+      },
+      {
+        "from_pct": 68,
+        "observed": 10,
+        "null_mean": 21.24,
+        "null_low": 13,
+        "null_high": 30
+      }
+    ],
+    "two_block_examples": [
+      {
+        "record": "QU0035 / KH0036",
+        "pendants": [7, 18],
+        "group_sizes": [3, 3, 3, 3],
+        "group_totals": [18, 16, 18, 15],
+        "first_shares_pct": [52.9, 54.5],
+        "block_share_pct": 50.7
+      },
+      {
+        "record": "QU0072 / KH0073",
+        "pendants": [1, 8],
+        "group_sizes": [2, 2, 2, 2],
+        "group_totals": [22, 21, 20, 17],
+        "first_shares_pct": [51.2, 54.1],
+        "block_share_pct": 53.8
+      },
+      {
+        "record": "QU0120 / KH0123",
+        "pendants": [104, 123],
+        "group_sizes": [5, 5, 5, 5],
+        "group_totals": [580, 570, 570, 351],
+        "first_shares_pct": [50.4, 61.9],
+        "block_share_pct": 55.5
+      },
+      {
+        "record": "QU0152 / KH0156",
+        "pendants": [73, 108],
+        "group_sizes": [9, 9, 9, 9],
+        "group_totals": [304, 299, 356, 237],
+        "first_shares_pct": [50.4, 60.0],
+        "block_share_pct": 50.4
+      },
+      {
+        "record": "QU0160 / KH0164",
+        "pendants": [9, 16],
+        "group_sizes": [2, 2, 2, 2],
+        "group_totals": [703, 685, 831, 613],
+        "first_shares_pct": [50.6, 57.5],
+        "block_share_pct": 49.0
+      },
+      {
+        "record": "QU0226 / KH0232",
+        "pendants": [5, 25],
+        "group_sizes": [6, 5, 5, 5],
+        "group_totals": [46, 40, 43, 32],
+        "first_shares_pct": [53.5, 57.3],
+        "block_share_pct": 53.4
+      },
+      {
+        "record": "QU0240 / KH0247",
+        "pendants": [16, 35],
+        "group_sizes": [5, 5, 5, 5],
+        "group_totals": [17836, 14592, 16293, 12928],
+        "first_shares_pct": [55.0, 55.8],
+        "block_share_pct": 52.6
+      },
+      {
+        "record": "QU0431 / KH0446",
+        "pendants": [12, 31],
+        "group_sizes": [5, 5, 5, 5],
+        "group_totals": [303, 291, 299, 190],
+        "first_shares_pct": [51.0, 61.1],
+        "block_share_pct": 54.8
+      },
+      {
+        "record": "QU0502 / KH0517",
+        "pendants": [223, 258],
+        "group_sizes": [9, 9, 9, 9],
+        "group_totals": [1641, 1507, 1898, 1410],
+        "first_shares_pct": [52.1, 57.4],
+        "block_share_pct": 48.8
+      }
+    ]
+  },
+  "level1": {
+    "records": 588,
+    "records_with_pendants": 586,
+    "evaluable": 500,
+    "not_evaluable": 88,
+    "evaluable_min_pct": 50,
+    "model_pendants": 26,
+    "model_total": 4028,
+    "model_blocks": 12,
+    "murra_total": 3938,
+    "intrinsic_variables": 41,
+    "similarities": 15,
+    "weight_core": 1,
+    "weight_support": 0.5,
+    "weight_color": 0.25,
+    "align_tolerance_pct": 25,
+    "self_score": 1,
+    "murra_score": 0.923,
+    "shuffled_align": 0.479,
+    "shuffled_pairs": 0.384,
+    "known_pairs": 8,
+    "known_pairs_detected": 6,
+    "known_pairs_p": 0.032,
+    "known_pairs_permutations": 30,
+    "random_pairs": 300,
+    "random_median": 0.25,
+    "random_p95": 0.629,
+    "random_max": 1,
+    "score_median": 0.46,
+    "score_p75": 0.512,
+    "score_max": 0.65,
+    "top_quipu": "QU0150",
+    "top_okr": "KH0154",
+    "top_alias": "UR1138 / AS138",
+    "top_provenance": "Ica",
+    "top_pendants": 35,
+    "top_total": 4354,
+    "top_score": 0.65,
+    "top_aligned": 18,
+    "top_within": 13,
+    "top_blocks_first": "B03",
+    "top_blocks_last": "B10",
+    "top_example": {
+      "garrisons_candidate": "160, 160",
+      "garrisons_model": "200, 200",
+      "weavers_candidate": "450",
+      "weavers_model": "400",
+      "herders_candidate": "220",
+      "herders_model": "240",
+      "producers_candidate": "50, 50, 60, 40",
+      "producers_model": "40, 40, 60, 40",
+      "tambo_candidate": "84, 50, 45",
+      "tambo_model": "68, 40, 40"
+    },
+    "level2_candidates": {
+      "kh0127_rank": 23,
+      "kh0127_score": 0.575,
+      "others_rank_best": 104,
+      "others_rank_worst": 267
+    },
+    "sensitivity": {
+      "of": 10,
+      "order_only": 6,
+      "blocks_only": 1,
+      "no_color": 7,
+      "equal_weights": 4,
+      "core_only": 7
+    },
+    "size_rho": {
+      "blocks12": 0.687,
+      "align_rel": 0.769,
+      "color_bound": -0.846
+    },
+    "export": {
+      "groups": 5086,
+      "groups_total": 5095,
+      "neighbors": 8,
+      "weight_order": 1,
+      "weight_pairs": 1,
+      "weight_round": 1,
+      "weight_scale": 0.5,
+      "weight_color": 0.25
+    },
+    "tests": 27,
+    "top": [
+      {
+        "rank": 1,
+        "quipu_id": "QU0150",
+        "okr_id": "KH0154",
+        "alias": "UR1138 / AS138",
+        "provenance": "Ica",
+        "score": 0.6504,
+        "aligned": 18,
+        "within": 13,
+        "direction": "directo",
+        "contrib": {
+          "sequence": 0.2422,
+          "blocks": 0.185,
+          "round": 0.0679,
+          "size": 0.1173,
+          "color": 0.0378
+        }
+      },
+      {
+        "rank": 2,
+        "quipu_id": "QU0442",
+        "okr_id": "KH0457",
+        "alias": "UR219",
+        "provenance": "Ica",
+        "score": 0.6339,
+        "aligned": 14,
+        "within": 11,
+        "direction": "directo",
+        "contrib": {
+          "sequence": 0.2321,
+          "blocks": 0.2002,
+          "round": 0.0772,
+          "size": 0.0778,
+          "color": 0.0465
+        }
+      },
+      {
+        "rank": 3,
+        "quipu_id": "QU0479",
+        "okr_id": "KH0494",
+        "alias": "UR258",
+        "provenance": "Incahuasi",
+        "score": 0.6232,
+        "aligned": 16,
+        "within": 10,
+        "direction": "inverso",
+        "contrib": {
+          "sequence": 0.2384,
+          "blocks": 0.1935,
+          "round": 0.0387,
+          "size": 0.1084,
+          "color": 0.0444
+        }
+      },
+      {
+        "rank": 4,
+        "quipu_id": "QU0431",
+        "okr_id": "KH0446",
+        "alias": "UR208",
+        "provenance": "Pachacamac",
+        "score": 0.6217,
+        "aligned": 16,
+        "within": 7,
+        "direction": "inverso",
+        "contrib": {
+          "sequence": 0.2523,
+          "blocks": 0.1999,
+          "round": 0.0661,
+          "size": 0.063,
+          "color": 0.0403
+        }
+      },
+      {
+        "rank": 5,
+        "quipu_id": "QU0120",
+        "okr_id": "KH0123",
+        "alias": "UR1109 / AS109",
+        "provenance": "Ica",
+        "score": 0.6104,
+        "aligned": 11,
+        "within": 7,
+        "direction": "inverso",
+        "contrib": {
+          "sequence": 0.2124,
+          "blocks": 0.2038,
+          "round": 0.0743,
+          "size": 0.0796,
+          "color": 0.0402
+        }
+      }
+    ]
+  }
+}

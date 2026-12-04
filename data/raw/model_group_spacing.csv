@@ -1,0 +1,8 @@
+﻿model_group,quipu_id,first_order,last_order,group_spacing_cm,spacing_source
+1,QU1001,1,2,2.0,illustrative
+2,QU1001,3,6,4.0,illustrative
+3,QU1001,7,12,2.0,illustrative
+4,QU1001,13,21,3.0,illustrative
+5,QU1001,22,24,6.0,illustrative
+6,QU1001,25,25,2.0,illustrative
+7,QU1001,26,26,,not_applicable
